@@ -39,6 +39,7 @@ export default async function FilmDetailPage({ params }: FilmDetailPageProps) {
             title={item.title}
             objectFitClassName="object-contain"
             posterFitClassName="object-cover"
+            priority
           />
         ) : item.embedUrl ? (
           <div className="aspect-video overflow-hidden rounded-[2px] border border-neutral-300 bg-black shadow-[0_8px_22px_rgba(0,0,0,0.12)]">

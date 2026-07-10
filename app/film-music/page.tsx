@@ -23,8 +23,8 @@ export default function FilmMusicPage() {
       <section id="film-work" className="scroll-mt-28 bg-paper py-[4.9rem] md:scroll-mt-32 md:py-24 lg:py-28">
         <Container className="max-w-none px-4 sm:px-5 md:px-[44px] xl:px-[60px]">
           <div className="grid gap-8 md:grid-cols-2 2xl:grid-cols-3">
-            {filmMusicItems.map((item) => (
-              <FilmGridItem key={item.slug} item={item} />
+            {filmMusicItems.map((item, index) => (
+              <FilmGridItem key={item.slug} item={item} priority={index < 2} />
             ))}
           </div>
         </Container>
@@ -53,7 +53,7 @@ export default function FilmMusicPage() {
             <LayeredIntensityPlayer track={layeredIntensityDemoTrack} />
 
             <div className="xl:pt-[3.35rem]">
-              <PosterAudioCard track={smokeBreakMenuTrack} />
+              <PosterAudioCard track={smokeBreakMenuTrack} priority />
             </div>
           </div>
         </Container>

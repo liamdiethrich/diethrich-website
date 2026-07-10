@@ -49,7 +49,7 @@ function WorkPreview({ item }: { item: FilmMusicItem }) {
 export default function HomePage() {
   return (
     <div className="bg-canvas text-ink">
-      <section className="relative -mt-[76px] min-h-[100svh] overflow-hidden bg-ink md:-mt-[92px]">
+      <section className="relative -mt-[76px] min-h-[90svh] overflow-hidden bg-ink md:-mt-[92px]">
         <Image
           src="/images/home/liam-conducting-enhanced.jpg"
           alt="Liam Diethrich conducting an orchestra in the studio"
@@ -71,12 +71,12 @@ export default function HomePage() {
           />
         </div>
 
-        <Container className="relative z-10 flex min-h-[100svh] max-w-none items-end px-4 pb-8 pt-28 sm:px-5 md:px-[44px] md:pb-[4.5rem] md:pt-32 xl:px-[60px]">
+        <Container className="relative z-10 flex min-h-[90svh] max-w-none items-end px-4 pb-7 pt-28 sm:px-5 md:px-[44px] md:pb-14 md:pt-32 xl:px-[60px]">
           <div className="grid w-full gap-10 md:grid-cols-12 md:items-end">
             <div className="md:col-span-6 md:col-start-7">
               <div className="max-w-[19.5rem] space-y-4 text-ivory sm:max-w-[24rem] md:ml-auto md:max-w-[32rem] md:space-y-5">
                 <div className="space-y-4">
-                  <h1 className="font-heading text-[clamp(2.35rem,10.5vw,3.65rem)] uppercase leading-[0.9] tracking-[0.14em] md:text-[clamp(3.75rem,4.8vw,5.35rem)] md:tracking-[0.16em]">
+                  <h1 className="font-heading text-[2.65rem] uppercase leading-[0.9] tracking-[0.14em] sm:text-[3.35rem] md:text-[4.25rem] md:tracking-[0.16em] lg:text-[4.85rem] xl:text-[5.15rem]">
                     Liam Diethrich
                   </h1>
                   <p className="max-w-[26rem] font-display text-[1.62rem] leading-[1.02] text-ivory md:text-[2.6rem]">
@@ -126,7 +126,7 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <section className="border-t border-black/8 bg-[linear-gradient(180deg,#ece5da_0%,#e7dfd4_100%)] py-[4.5rem] md:py-24 lg:py-28">
+      <section className="border-t border-black/8 bg-[linear-gradient(180deg,#ece5da_0%,#e7dfd4_100%)] pb-[4.5rem] pt-5 md:pb-24 md:pt-8 lg:pb-28 lg:pt-10">
         <Container className="max-w-none px-4 sm:px-5 md:px-[44px] xl:px-[60px]">
           <div className="grid gap-5 md:grid-cols-2">
             {selectedWorks.map((item) => (

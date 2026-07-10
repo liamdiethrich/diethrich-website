@@ -7,6 +7,7 @@ import { NormalTrack } from "@/content/gameMusic";
 
 type PosterAudioCardProps = {
   track: NormalTrack;
+  priority?: boolean;
 };
 
 function formatDuration(seconds: number) {
@@ -20,7 +21,7 @@ function formatDuration(seconds: number) {
   return `${minutes}:${remainingSeconds.toString().padStart(2, "0")}`;
 }
 
-export function PosterAudioCard({ track }: PosterAudioCardProps) {
+export function PosterAudioCard({ track, priority = false }: PosterAudioCardProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
@@ -78,6 +79,7 @@ export function PosterAudioCard({ track }: PosterAudioCardProps) {
           alt={imageAlt}
           fill
           sizes="(max-width: 1279px) 100vw, 320px"
+          priority={priority}
           className="object-cover"
         />
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(12,12,14,0.04)_0%,rgba(12,12,14,0.18)_40%,rgba(12,12,14,0.62)_100%)]" />

@@ -12,6 +12,7 @@ type PosterVideoCardProps = {
   objectFitClassName?: string;
   posterFitClassName?: string;
   sizes?: string;
+  priority?: boolean;
 };
 
 export function PosterVideoCard({
@@ -21,7 +22,8 @@ export function PosterVideoCard({
   className = "",
   objectFitClassName = "object-cover",
   posterFitClassName = "object-cover",
-  sizes = "(max-width: 768px) 100vw, 50vw"
+  sizes = "(max-width: 768px) 100vw, 50vw",
+  priority = false
 }: PosterVideoCardProps) {
   const cardRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -188,6 +190,7 @@ export function PosterVideoCard({
             alt=""
             fill
             sizes={sizes}
+            priority={priority}
             className={`${posterFitClassName} transition duration-500 group-hover:scale-[1.008]`}
           />
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,10,12,0.06)_0%,rgba(10,10,12,0.38)_52%,rgba(10,10,12,0.62)_100%)]" />

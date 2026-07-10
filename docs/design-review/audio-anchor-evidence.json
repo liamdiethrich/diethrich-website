@@ -1,0 +1,130 @@
+{
+  "generatedAt": "2026-07-06T00:29:42.240Z",
+  "evidenceScope": "production build served locally",
+  "evidence": [
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by E",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "53.6px",
+          "height": 51,
+          "tag": "h2",
+          "text": "Additional Music",
+          "top": 273
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Finally Free",
+          "top": 393
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "To Rise Against",
+          "top": 393
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Final Descent",
+          "top": 634
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Meadow",
+          "top": 634
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Transfigured in Flame",
+          "top": 875
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Serpents Uncoil",
+          "top": 875
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [
+        {
+          "left": 1121,
+          "right": 1505,
+          "tag": "img",
+          "text": ""
+        }
+      ],
+      "routeId": "audio-tracks-section",
+      "scroll": {
+        "height": 4210,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music#audio-tracks",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-audio-tracks-section-viewport.jpg"
+    },
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by Ex Ibex LIFE IS BEAUTIFUL Goodbye, My Son (Rescore) Recorded with",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "38.4px",
+          "height": 36,
+          "tag": "h2",
+          "text": "Additional Music",
+          "top": 219
+        },
+        {
+          "fontSize": "25.92px",
+          "height": 25,
+          "tag": "h3",
+          "text": "Finally Free",
+          "top": 587
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [],
+      "routeId": "audio-tracks-section",
+      "scroll": {
+        "height": 8109,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music#audio-tracks",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-audio-tracks-section-viewport.jpg"
+    }
+  ]
+}

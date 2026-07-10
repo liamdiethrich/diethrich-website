@@ -5,6 +5,7 @@ import { PosterVideoCard } from "./PosterVideoCard";
 type FilmGridItemProps = {
   item: FilmMusicItem;
   variant?: "feature" | "standard";
+  priority?: boolean;
 };
 
 function getVideoEmbed(title: string, url: string) {
@@ -21,7 +22,7 @@ function getVideoEmbed(title: string, url: string) {
   );
 }
 
-function getLocalVideo(item: FilmMusicItem) {
+function getLocalVideo(item: FilmMusicItem, priority: boolean) {
   if (!item.videoUrl) {
     return null;
   }
@@ -34,17 +35,18 @@ function getLocalVideo(item: FilmMusicItem) {
       className="transition-shadow duration-300 group-hover:shadow-[0_30px_56px_rgba(23,18,16,0.14)]"
       objectFitClassName="object-contain"
       posterFitClassName="object-cover"
+      priority={priority}
     />
   );
 }
 
-export function FilmGridItem({ item, variant = "standard" }: FilmGridItemProps) {
+export function FilmGridItem({ item, variant = "standard", priority = false }: FilmGridItemProps) {
   const caption = item.homeCaption?.trim();
   const isFeature = variant === "feature";
 
   return (
     <article className={`group ${isFeature ? "space-y-6 md:space-y-7" : "space-y-5 md:space-y-6"}`}>
-      {item.videoUrl ? getLocalVideo(item) : item.embedUrl ? getVideoEmbed(item.title, item.embedUrl) : null}
+      {item.videoUrl ? getLocalVideo(item, priority) : item.embedUrl ? getVideoEmbed(item.title, item.embedUrl) : null}
 
       <div className={`border-b border-black/10 ${isFeature ? "pb-6 md:pb-7" : "pb-5"}`}>
         <div className={`grid gap-4 ${isFeature ? "md:grid-cols-[minmax(0,1fr)_minmax(12rem,18rem)] md:gap-7" : ""}`}>

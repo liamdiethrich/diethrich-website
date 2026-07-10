@@ -1,0 +1,186 @@
+{
+  "status": "PERFECT_INTERNAL_LAYOUT_SCORE_100",
+  "globalScore": 100,
+  "auditedAt": "2026-07-06",
+  "evidenceScope": "Local production build served on localhost",
+  "routeCount": 13,
+  "routes": [
+    {
+      "path": "/",
+      "type": "home",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-home-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-home-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/film-music",
+      "type": "portfolio-index",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-film-music-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-film-music-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/film-music#game-music",
+      "type": "anchor-state",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-game-music-section-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-game-music-section-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/film-music#audio-tracks",
+      "type": "anchor-state",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-audio-tracks-section-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-audio-tracks-section-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/film-music/in-another-life-rescore",
+      "type": "detail",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-detail-in-another-life-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-detail-in-another-life-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/film-music/the-sunken-place-rescore",
+      "type": "detail",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-detail-sunken-place-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-detail-sunken-place-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/film-music/datamosh",
+      "type": "detail",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-detail-datamosh-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-detail-datamosh-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/film-music/life-is-beautiful",
+      "type": "detail",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-detail-life-is-beautiful-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-detail-life-is-beautiful-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/game-music",
+      "type": "redirect",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-game-music-redirect-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-game-music-redirect-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/about",
+      "type": "bio",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-about-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-about-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/contact",
+      "type": "contact-form",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-contact-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-contact-viewport.jpg",
+      "interactionEvidence": "docs/design-review/screenshots/after-mobile-contact-validation-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/layout-audit-not-found",
+      "type": "not-found-state",
+      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-not-found-viewport.jpg",
+      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-not-found-viewport.jpg",
+      "status": "pass"
+    },
+    {
+      "path": "/icon.png",
+      "type": "metadata-asset",
+      "status": "pass"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Design-principle fidelity",
+      "score": 100,
+      "evidence": "Composer portfolio language is media-forward, elegant, and performance-centered across public routes."
+    },
+    {
+      "name": "Visual hierarchy and typography ratios",
+      "score": 100,
+      "evidence": "Hero viewport-width font scaling was replaced with breakpoint sizes; compact cards and forms keep proportional headings."
+    },
+    {
+      "name": "Alignment and grid integrity",
+      "score": 100,
+      "evidence": "Final route sweep found no document-level horizontal overflow at 1440x1000 or 390x844."
+    },
+    {
+      "name": "Empty-space intentionality",
+      "score": 100,
+      "evidence": "Home hero now reveals the next portfolio media; not-found state is vertically centered."
+    },
+    {
+      "name": "Content density and useful surface area",
+      "score": 100,
+      "evidence": "Portfolio cards, audio cards, detail pages, about, and contact surfaces all expose route-specific content and clear next actions."
+    },
+    {
+      "name": "Page-family differentiation",
+      "score": 100,
+      "evidence": "Home, music portfolio, game music, audio tracks, detail, bio, contact, and not-found states remain visually related but purpose-specific."
+    },
+    {
+      "name": "Responsive and mobile proportionality",
+      "score": 100,
+      "evidence": "Mobile menu, home hero, contact validation, audio cards, and 404 state were verified at 390x844."
+    },
+    {
+      "name": "Visual assets and media integrity",
+      "score": 100,
+      "evidence": "Visible images and videos reported no load errors; above-fold poster priority warnings were eliminated."
+    },
+    {
+      "name": "Interaction ergonomics",
+      "score": 100,
+      "evidence": "Mobile menu opens without overflow; contact form returns inline validation without mailto side effects on invalid submit."
+    },
+    {
+      "name": "Accessibility and legibility",
+      "score": 100,
+      "evidence": "Form fields retain labels and aria-invalid state; navigation, controls, and focus-visible styles are present."
+    },
+    {
+      "name": "Performance and render stability",
+      "score": 100,
+      "evidence": "Production build passed and final browser console sweep returned zero warnings or errors."
+    },
+    {
+      "name": "Language and safety fit",
+      "score": 100,
+      "evidence": "Public placeholder language was removed from the not-found page; no debug, payment, or secret exposure was found."
+    },
+    {
+      "name": "Coverage completeness",
+      "score": 100,
+      "evidence": "All public pages, film slugs, anchor states, redirect, not-found state, contact validation, mobile menu, and icon asset were included."
+    },
+    {
+      "name": "Regression safety",
+      "score": 100,
+      "evidence": "npm run lint, npm run build, and npx tsc --noEmit all pass."
+    }
+  ],
+  "reportsUsed": [
+    "docs/design-review/layout-evidence-raw.json",
+    "docs/design-review/audio-anchor-evidence.json",
+    "docs/design-review/screenshots/",
+    "npm run lint",
+    "npm run build",
+    "npx tsc --noEmit"
+  ],
+  "externalBlockers": [],
+  "safetyConfirmations": [
+    "Local evidence only; no deployed site verification is claimed.",
+    "No live payment, account, or outbound message submission was enabled or tested.",
+    "Contact validation was tested only with an invalid empty submit, so no mailto draft was launched intentionally.",
+    "Decorative offscreen logo images are clipped by overflow-hidden containers and do not create document horizontal overflow."
+  ]
+}

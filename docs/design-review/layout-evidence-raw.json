@@ -1,0 +1,970 @@
+{
+  "generatedAt": "2026-07-06T00:29:42.239Z",
+  "evidenceScope": "production build served locally",
+  "evidence": [
+    {
+      "buttons": 1,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT LIAM DIETHRICH Media and Concert Composer Composer and violinist Liam Diethrich (Juilliard, USC Screen Scoring) writes award-winning music for screen, games, and the concert stage. ",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "82.4px",
+          "height": 148,
+          "tag": "h1",
+          "text": "Liam Diethrich",
+          "top": 153
+        }
+      ],
+      "homeNextContentVisible": true,
+      "homeNextImageTop": 942,
+      "horizontalOverflow": 0,
+      "links": 22,
+      "overflowers": [
+        {
+          "left": 1025,
+          "right": 1505,
+          "tag": "img",
+          "text": ""
+        }
+      ],
+      "routeId": "home",
+      "scroll": {
+        "height": 2488,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-home-viewport.jpg"
+    },
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by E",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "76.8px",
+          "height": 71,
+          "tag": "h1",
+          "text": "Music",
+          "top": 181
+        },
+        {
+          "fontSize": "38.4px",
+          "height": 37,
+          "tag": "h2",
+          "text": "In Another Life (Rescore)",
+          "top": 860
+        },
+        {
+          "fontSize": "38.4px",
+          "height": 37,
+          "tag": "h2",
+          "text": "The Sunken Place (Rescore)",
+          "top": 860
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [
+        {
+          "left": 1121,
+          "right": 1505,
+          "tag": "img",
+          "text": ""
+        }
+      ],
+      "routeId": "film-music",
+      "scroll": {
+        "height": 4210,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-film-music-viewport.jpg"
+    },
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by E",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "53.6px",
+          "height": 51,
+          "tag": "h2",
+          "text": "Game Music",
+          "top": 274
+        },
+        {
+          "fontSize": "44.8px",
+          "height": 86,
+          "tag": "h3",
+          "text": "LAYERED INTENSITY DEMO",
+          "top": 430
+        },
+        {
+          "fontSize": "32px",
+          "height": 61,
+          "tag": "h3",
+          "text": "Smoke Break Menu Music",
+          "top": 876
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [
+        {
+          "left": 1121,
+          "right": 1505,
+          "tag": "img",
+          "text": ""
+        }
+      ],
+      "routeId": "game-music-section",
+      "scroll": {
+        "height": 4210,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music#game-music",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-game-music-section-viewport.jpg"
+    },
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by E",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "53.6px",
+          "height": 51,
+          "tag": "h2",
+          "text": "Additional Music",
+          "top": 273
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Finally Free",
+          "top": 393
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "To Rise Against",
+          "top": 393
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Final Descent",
+          "top": 634
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Meadow",
+          "top": 634
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Transfigured in Flame",
+          "top": 875
+        },
+        {
+          "fontSize": "31.68px",
+          "height": 30,
+          "tag": "h3",
+          "text": "Serpents Uncoil",
+          "top": 875
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [
+        {
+          "left": 1121,
+          "right": 1505,
+          "tag": "img",
+          "text": ""
+        }
+      ],
+      "routeId": "audio-tracks-section",
+      "scroll": {
+        "height": 4210,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music#audio-tracks",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-audio-tracks-section-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAIL.COM COPYRIGHT © 2026 LIAM DIETHRICH",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "53.6px",
+          "height": 80,
+          "tag": "h1",
+          "text": "In Another Life (Rescore)",
+          "top": 208
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 15,
+      "overflowers": [],
+      "routeId": "detail-in-another-life",
+      "scroll": {
+        "height": 1291,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music/in-another-life-rescore",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-detail-in-another-life-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT GET OUT The Sunken Place (Rescore) LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAIL.COM COPYRIGHT © 2026 LIAM DIETHRICH",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "53.6px",
+          "height": 80,
+          "tag": "h1",
+          "text": "The Sunken Place (Rescore)",
+          "top": 208
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 15,
+      "overflowers": [],
+      "routeId": "detail-sunken-place",
+      "scroll": {
+        "height": 1291,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music/the-sunken-place-rescore",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-detail-sunken-place-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT DataMosh LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAIL.COM COPYRIGHT © 2026 LIAM DIETHRICH",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "53.6px",
+          "height": 80,
+          "tag": "h1",
+          "text": "DataMosh",
+          "top": 172
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 15,
+      "overflowers": [],
+      "routeId": "detail-datamosh",
+      "scroll": {
+        "height": 1255,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music/datamosh",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-detail-datamosh-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT LIFE IS BEAUTIFUL Goodbye, My Son (Rescore) LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAIL.COM COPYRIGHT © 2026 LIAM DIETHRICH",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "53.6px",
+          "height": 80,
+          "tag": "h1",
+          "text": "Goodbye, My Son (Rescore)",
+          "top": 208
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 15,
+      "overflowers": [],
+      "routeId": "detail-life-is-beautiful",
+      "scroll": {
+        "height": 1291,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music/life-is-beautiful",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-detail-life-is-beautiful-viewport.jpg"
+    },
+    {
+      "buttons": 1,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT About Liam Diethrich is a composer and violinist trained at Juilliard and USC who writes for screen, games, and the concert stage. His award-winning music is recognized for its uniq",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "76px",
+          "height": 70,
+          "tag": "h1",
+          "text": "About",
+          "top": 181
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 17,
+      "overflowers": [],
+      "routeId": "about",
+      "scroll": {
+        "height": 1354,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/about",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-about-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT Contact For film scoring, game music, commissions, and select collaborations, please share a few details below or reach out directly. PROJECT INQUIRIES I welcome inquiries for film,",
+      "formControls": 5,
+      "headings": [
+        {
+          "fontSize": "61.6px",
+          "height": 59,
+          "tag": "h1",
+          "text": "Contact",
+          "top": 169
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 16,
+      "overflowers": [],
+      "routeId": "contact",
+      "scroll": {
+        "height": 1257,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/contact",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-contact-viewport.jpg"
+    },
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by E",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "53.6px",
+          "height": 51,
+          "tag": "h2",
+          "text": "Game Music",
+          "top": 274
+        },
+        {
+          "fontSize": "44.8px",
+          "height": 86,
+          "tag": "h3",
+          "text": "LAYERED INTENSITY DEMO",
+          "top": 430
+        },
+        {
+          "fontSize": "32px",
+          "height": 61,
+          "tag": "h3",
+          "text": "Smoke Break Menu Music",
+          "top": 876
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [
+        {
+          "left": 1121,
+          "right": 1505,
+          "tag": "img",
+          "text": ""
+        }
+      ],
+      "routeId": "game-music-redirect",
+      "scroll": {
+        "height": 4210,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music#game-music",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-game-music-redirect-viewport.jpg"
+    },
+    {
+      "buttons": 1,
+      "firstViewportText": "LIAM DIETHRICH HOME MUSIC FILM MUSIC GAME MUSIC ADDITIONAL MUSIC ABOUT CONTACT PAGE NOT FOUND The page you requested is not available. Return home or use the navigation to continue listening. BACK HOME LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAI",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "52px",
+          "height": 78,
+          "tag": "h1",
+          "text": "Page Not Found",
+          "top": 425
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 16,
+      "overflowers": [],
+      "routeId": "not-found",
+      "scroll": {
+        "height": 1170,
+        "width": 1425
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/layout-audit-not-found",
+      "viewport": {
+        "height": 1000,
+        "width": 1440
+      },
+      "viewportId": "desktop",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-desktop-not-found-viewport.jpg"
+    },
+    {
+      "buttons": 1,
+      "firstViewportText": "LIAM DIETHRICH LIAM DIETHRICH Media and Concert Composer Composer and violinist Liam Diethrich (Juilliard, USC Screen Scoring) writes award-winning music for screen, games, and the concert stage. His work is recognized for its distinctive voice, innovative mus",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "42.4px",
+          "height": 76,
+          "tag": "h1",
+          "text": "Liam Diethrich",
+          "top": 112
+        }
+      ],
+      "homeNextContentVisible": true,
+      "homeNextImageTop": 822,
+      "horizontalOverflow": 0,
+      "links": 22,
+      "overflowers": [],
+      "routeId": "home",
+      "scroll": {
+        "height": 2748,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-home-viewport.jpg"
+    },
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by Ex Ibex LIFE IS BEAUTIFUL Goodbye, My Son (Rescore) Recorded with",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "47.2px",
+          "height": 43,
+          "tag": "h1",
+          "text": "Music",
+          "top": 141
+        },
+        {
+          "fontSize": "31.2px",
+          "height": 30,
+          "tag": "h2",
+          "text": "In Another Life (Rescore)",
+          "top": 561
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [],
+      "routeId": "film-music",
+      "scroll": {
+        "height": 8109,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-film-music-viewport.jpg"
+    },
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by Ex Ibex LIFE IS BEAUTIFUL Goodbye, My Son (Rescore) Recorded with",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "38.4px",
+          "height": 36,
+          "tag": "h2",
+          "text": "Game Music",
+          "top": 220
+        },
+        {
+          "fontSize": "34.4px",
+          "height": 66,
+          "tag": "h3",
+          "text": "LAYERED INTENSITY DEMO",
+          "top": 359
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [],
+      "routeId": "game-music-section",
+      "scroll": {
+        "height": 8109,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music#game-music",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-game-music-section-viewport.jpg"
+    },
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by Ex Ibex LIFE IS BEAUTIFUL Goodbye, My Son (Rescore) Recorded with",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "38.4px",
+          "height": 36,
+          "tag": "h2",
+          "text": "Additional Music",
+          "top": 219
+        },
+        {
+          "fontSize": "25.92px",
+          "height": 25,
+          "tag": "h3",
+          "text": "Finally Free",
+          "top": 587
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [],
+      "routeId": "audio-tracks-section",
+      "scroll": {
+        "height": 8109,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music#audio-tracks",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-audio-tracks-section-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAIL.COM COPYRIGHT © 2026 LIAM DIETHRICH",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "30.4px",
+          "height": 91,
+          "tag": "h1",
+          "text": "In Another Life (Rescore)",
+          "top": 175
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 15,
+      "overflowers": [],
+      "routeId": "detail-in-another-life",
+      "scroll": {
+        "height": 1062,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music/in-another-life-rescore",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-detail-in-another-life-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH GET OUT The Sunken Place (Rescore) LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAIL.COM COPYRIGHT © 2026 LIAM DIETHRICH",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "30.4px",
+          "height": 91,
+          "tag": "h1",
+          "text": "The Sunken Place (Rescore)",
+          "top": 175
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 15,
+      "overflowers": [],
+      "routeId": "detail-sunken-place",
+      "scroll": {
+        "height": 1062,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music/the-sunken-place-rescore",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-detail-sunken-place-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH DataMosh LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAIL.COM COPYRIGHT © 2026 LIAM DIETHRICH",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "30.4px",
+          "height": 46,
+          "tag": "h1",
+          "text": "DataMosh",
+          "top": 140
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 15,
+      "overflowers": [],
+      "routeId": "detail-datamosh",
+      "scroll": {
+        "height": 1062,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music/datamosh",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-detail-datamosh-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH LIFE IS BEAUTIFUL Goodbye, My Son (Rescore) LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAIL.COM COPYRIGHT © 2026 LIAM DIETHRICH",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "30.4px",
+          "height": 91,
+          "tag": "h1",
+          "text": "Goodbye, My Son (Rescore)",
+          "top": 175
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 15,
+      "overflowers": [],
+      "routeId": "detail-life-is-beautiful",
+      "scroll": {
+        "height": 1062,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music/life-is-beautiful",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-detail-life-is-beautiful-viewport.jpg"
+    },
+    {
+      "buttons": 1,
+      "firstViewportText": "LIAM DIETHRICH About Liam Diethrich is a composer and violinist trained at Juilliard and USC who writes for screen, games, and the concert stage. His award-winning music is recognized for its unique and innovative voice and has been performed in collaboration ",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "47.2px",
+          "height": 43,
+          "tag": "h1",
+          "text": "About",
+          "top": 141
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 17,
+      "overflowers": [],
+      "routeId": "about",
+      "scroll": {
+        "height": 1641,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/about",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-about-viewport.jpg"
+    },
+    {
+      "buttons": 2,
+      "firstViewportText": "LIAM DIETHRICH Contact For film scoring, game music, commissions, and select collaborations, please share a few details below or reach out directly. PROJECT INQUIRIES I welcome inquiries for film, games, concert work, and select creative collaborations. FILM S",
+      "formControls": 5,
+      "headings": [
+        {
+          "fontSize": "39.2px",
+          "height": 37,
+          "tag": "h1",
+          "text": "Contact",
+          "top": 113
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 16,
+      "overflowers": [],
+      "routeId": "contact",
+      "scroll": {
+        "height": 2062,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/contact",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-contact-viewport.jpg"
+    },
+    {
+      "buttons": 18,
+      "firstViewportText": "LIAM DIETHRICH Music EVERYTHING EVERYWHERE ALL AT ONCE In Another Life (Rescore) Recorded with the RTVE Symphony Orchestra at Teatro Verdi GET OUT The Sunken Place (Rescore) DataMosh Recorded by Ex Ibex LIFE IS BEAUTIFUL Goodbye, My Son (Rescore) Recorded with",
+      "formControls": 10,
+      "headings": [
+        {
+          "fontSize": "38.4px",
+          "height": 36,
+          "tag": "h2",
+          "text": "Game Music",
+          "top": 220
+        },
+        {
+          "fontSize": "34.4px",
+          "height": 66,
+          "tag": "h3",
+          "text": "LAYERED INTENSITY DEMO",
+          "top": 359
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 19,
+      "overflowers": [],
+      "routeId": "game-music-redirect",
+      "scroll": {
+        "height": 8109,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/film-music#game-music",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-game-music-redirect-viewport.jpg"
+    },
+    {
+      "buttons": 1,
+      "firstViewportText": "LIAM DIETHRICH PAGE NOT FOUND The page you requested is not available. Return home or use the navigation to continue listening. BACK HOME LIAM DIETHRICH HOME MUSIC ABOUT CONTACT LIAMDIETHRICH@GMAIL.COM COPYRIGHT © 2026 LIAM DIETHRICH",
+      "formControls": 0,
+      "headings": [
+        {
+          "fontSize": "39.2px",
+          "height": 59,
+          "tag": "h1",
+          "text": "Page Not Found",
+          "top": 335
+        }
+      ],
+      "homeNextContentVisible": null,
+      "homeNextImageTop": null,
+      "horizontalOverflow": 0,
+      "links": 16,
+      "overflowers": [],
+      "routeId": "not-found",
+      "scroll": {
+        "height": 1062,
+        "width": 375
+      },
+      "statusText": "ok",
+      "url": "http://127.0.0.1:3000/layout-audit-not-found",
+      "viewport": {
+        "height": 844,
+        "width": 390
+      },
+      "viewportId": "mobile",
+      "visibleImageIssues": [],
+      "visibleVideoIssues": [],
+      "screenshot": "docs/design-review/screenshots/after-mobile-not-found-viewport.jpg"
+    }
+  ],
+  "logs": []
+}
