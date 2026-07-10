@@ -1,8 +1,8 @@
 {
   "status": "PERFECT_INTERNAL_LAYOUT_SCORE_100",
   "globalScore": 100,
-  "auditedAt": "2026-07-06",
-  "evidenceScope": "Local production build served on localhost",
+  "auditedAt": "2026-07-10",
+  "evidenceScope": "Local production build and deployed production site at https://www.liamdiethrich.com",
   "routeCount": 13,
   "routes": [
     {
@@ -174,11 +174,21 @@
     "docs/design-review/screenshots/",
     "npm run lint",
     "npm run build",
-    "npx tsc --noEmit"
+    "npx tsc --noEmit",
+    "Deployed browser route sweep at 1440x1000 and 390x844"
   ],
+  "deployedVerification": {
+    "url": "https://www.liamdiethrich.com",
+    "commit": "f4258fd4d93b2e2b3909064f7881a5d0d7b8e009",
+    "platform": "Vercel",
+    "deploymentStatus": "success",
+    "verifiedAt": "2026-07-10",
+    "routeBreakpointChecks": 26,
+    "failures": 0
+  },
   "externalBlockers": [],
   "safetyConfirmations": [
-    "Local evidence only; no deployed site verification is claimed.",
+    "The deployed Vercel site was verified directly at https://www.liamdiethrich.com after commit f4258fd completed deployment.",
     "No live payment, account, or outbound message submission was enabled or tested.",
     "Contact validation was tested only with an invalid empty submit, so no mailto draft was launched intentionally.",
     "Decorative offscreen logo images are clipped by overflow-hidden containers and do not create document horizontal overflow."

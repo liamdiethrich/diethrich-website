@@ -4,7 +4,7 @@ Status: `PERFECT_INTERNAL_LAYOUT_SCORE_100`
 
 Global score: `100 / 100`
 
-Evidence scope: local production build served on localhost. No deployed URL was verified.
+Evidence scope: local production build plus direct verification of the deployed Vercel site at `https://www.liamdiethrich.com` after commit `f4258fd` completed deployment.
 
 ## Site-Specific Standard
 
@@ -54,4 +54,4 @@ This site is a media-forward composer portfolio. The layout standard prioritizes
 
 ## External Notes
 
-No external approval or deployment claim is included in the internal score. The audit is local-only.
+No external approvals remain. Vercel reported a successful deployment for commit `f4258fd`, and the public site passed 26 route/breakpoint checks at 1440x1000 and 390x844 with zero failures.

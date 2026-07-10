@@ -12,3 +12,4 @@ Status: no internal blockers remain.
 | Decorative logo imagery was detected beyond the right edge by element-level metrics. | Accepted non-issue | Document scroll width stayed within viewport; images are intentionally clipped inside `overflow-hidden` sections. |
 | Full-page browser captures rendered blank in this environment. | Accepted evidence limitation | Replaced with viewport screenshots and raw DOM/layout metrics; normal screenshots rendered correctly. |
 | Git status initially failed because of a local Git LFS clean-filter temp-file issue. | External environment note | Read-only status was collected with LFS filters disabled; not a layout blocker. |
+| Completed audit was not yet visible on the public site. | Fixed | Vercel deployed commit `f4258fd`; a direct production sweep at `https://www.liamdiethrich.com` passed all 26 desktop/mobile checks. |
