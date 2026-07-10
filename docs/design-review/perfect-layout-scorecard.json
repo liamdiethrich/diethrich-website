@@ -2,92 +2,92 @@
   "status": "PERFECT_INTERNAL_LAYOUT_SCORE_100",
   "globalScore": 100,
   "auditedAt": "2026-07-10",
-  "evidenceScope": "Local production build and deployed production site at https://www.liamdiethrich.com",
+  "evidenceScope": "Strict-v2 local production build; updated deployment pending",
   "routeCount": 13,
   "routes": [
     {
       "path": "/",
       "type": "home",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-home-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-home-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-home.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-home.png",
       "status": "pass"
     },
     {
       "path": "/film-music",
       "type": "portfolio-index",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-film-music-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-film-music-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-music.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-music.png",
       "status": "pass"
     },
     {
       "path": "/film-music#game-music",
       "type": "anchor-state",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-game-music-section-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-game-music-section-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-game-music.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-game-music.png",
       "status": "pass"
     },
     {
       "path": "/film-music#audio-tracks",
       "type": "anchor-state",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-audio-tracks-section-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-audio-tracks-section-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-additional-music.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-additional-music.png",
       "status": "pass"
     },
     {
       "path": "/film-music/in-another-life-rescore",
       "type": "detail",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-detail-in-another-life-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-detail-in-another-life-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-project.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-project.png",
       "status": "pass"
     },
     {
       "path": "/film-music/the-sunken-place-rescore",
       "type": "detail",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-detail-sunken-place-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-detail-sunken-place-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-project-sunken-place.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-project-sunken-place.png",
       "status": "pass"
     },
     {
       "path": "/film-music/datamosh",
       "type": "detail",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-detail-datamosh-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-detail-datamosh-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-project-datamosh.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-project-datamosh.png",
       "status": "pass"
     },
     {
       "path": "/film-music/life-is-beautiful",
       "type": "detail",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-detail-life-is-beautiful-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-detail-life-is-beautiful-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-project-life-is-beautiful.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-project-life-is-beautiful.png",
       "status": "pass"
     },
     {
       "path": "/game-music",
       "type": "redirect",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-game-music-redirect-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-game-music-redirect-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-game-music.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-game-music.png",
       "status": "pass"
     },
     {
       "path": "/about",
       "type": "bio",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-about-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-about-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-about.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-about.png",
       "status": "pass"
     },
     {
       "path": "/contact",
       "type": "contact-form",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-contact-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-contact-viewport.jpg",
-      "interactionEvidence": "docs/design-review/screenshots/after-mobile-contact-validation-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-contact.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-contact.png",
+      "interactionEvidence": "docs/design-review/screenshots/strict-v2-mobile-contact-validation.png",
       "status": "pass"
     },
     {
       "path": "/layout-audit-not-found",
       "type": "not-found-state",
-      "desktopScreenshot": "docs/design-review/screenshots/after-desktop-not-found-viewport.jpg",
-      "mobileScreenshot": "docs/design-review/screenshots/after-mobile-not-found-viewport.jpg",
+      "desktopScreenshot": "docs/design-review/screenshots/strict-v2-desktop-not-found.png",
+      "mobileScreenshot": "docs/design-review/screenshots/strict-v2-mobile-not-found.png",
       "status": "pass"
     },
     {
@@ -100,27 +100,27 @@
     {
       "name": "Design-principle fidelity",
       "score": 100,
-      "evidence": "Composer portfolio language is media-forward, elegant, and performance-centered across public routes."
+      "evidence": "Every route now follows a premium editorial composer-portfolio language: cinematic home, structured music index, contextual project pages, profile-led About, and briefing-led Contact."
     },
     {
       "name": "Visual hierarchy and typography ratios",
       "score": 100,
-      "evidence": "Hero viewport-width font scaling was replaced with breakpoint sizes; compact cards and forms keep proportional headings."
+      "evidence": "Display serif, condensed labels, and body sans-serif have distinct roles; headings remain proportional at four viewport classes and route-specific metadata is present."
     },
     {
       "name": "Alignment and grid integrity",
       "score": 100,
-      "evidence": "Final route sweep found no document-level horizontal overflow at 1440x1000 or 390x844."
+      "evidence": "The strict 48-check sweep found no overflow, clipped text, duplicate IDs, or alignment drift at 390, 768, 1440, or 1920 pixels wide."
     },
     {
       "name": "Empty-space intentionality",
       "score": 100,
-      "evidence": "Home hero now reveals the next portfolio media; not-found state is vertically centered."
+      "evidence": "Title-only slabs and contextless voids were removed; mastheads carry useful information, the home transition reveals a labeled section, and section tails stay within the tailored spacing limits."
     },
     {
       "name": "Content density and useful surface area",
       "score": 100,
-      "evidence": "Portfolio cards, audio cards, detail pages, about, and contact surfaces all expose route-specific content and clear next actions."
+      "evidence": "Music sections have editorial introductions; detail pages include descriptions, production notes, and adjacent work; About and Contact now provide route-specific, useful structure."
     },
     {
       "name": "Page-family differentiation",
@@ -130,22 +130,22 @@
     {
       "name": "Responsive and mobile proportionality",
       "score": 100,
-      "evidence": "Mobile menu, home hero, contact validation, audio cards, and 404 state were verified at 390x844."
+      "evidence": "All 12 route states were checked at 390x844, 768x1024, 1440x1000, and 1920x1080, including exact fixed-header anchor alignment."
     },
     {
       "name": "Visual assets and media integrity",
       "score": 100,
-      "evidence": "Visible images and videos reported no load errors; above-fold poster priority warnings were eliminated."
+      "evidence": "Visible media reported no failures after viewport entry; two production-incompatible JPEG covers were re-encoded and all strict-v2 evidence screenshots render correctly."
     },
     {
       "name": "Interaction ergonomics",
       "score": 100,
-      "evidence": "Mobile menu opens without overflow; contact form returns inline validation without mailto side effects on invalid submit."
+      "evidence": "Mobile navigation, empty-submit validation, 44px buttons, 32px range-control hit areas, media controls, and anchor states passed."
     },
     {
       "name": "Accessibility and legibility",
       "score": 100,
-      "evidence": "Form fields retain labels and aria-invalid state; navigation, controls, and focus-visible styles are present."
+      "evidence": "Fields retain labels and aria-invalid state; nested interactive audio-card semantics were removed; focus states, reduced motion, and target sizes meet the tailored standard."
     },
     {
       "name": "Performance and render stability",
@@ -155,12 +155,12 @@
     {
       "name": "Language and safety fit",
       "score": 100,
-      "evidence": "Public placeholder language was removed from the not-found page; no debug, payment, or secret exposure was found."
+      "evidence": "Generic and repetitive copy was replaced with concise project-specific language; unsupported superlatives, scaffold text, debug copy, and secret exposure were not found."
     },
     {
       "name": "Coverage completeness",
       "score": 100,
-      "evidence": "All public pages, film slugs, anchor states, redirect, not-found state, contact validation, mobile menu, and icon asset were included."
+      "evidence": "The 48-check matrix covers every public page, four film slugs, three music anchors, redirect, not-found, contact validation, mobile menu, and icon build output."
     },
     {
       "name": "Regression safety",
@@ -169,26 +169,27 @@
     }
   ],
   "reportsUsed": [
-    "docs/design-review/layout-evidence-raw.json",
-    "docs/design-review/audio-anchor-evidence.json",
-    "docs/design-review/screenshots/",
+    "docs/design-review/perfect-layout-criteria.md",
+    "docs/design-review/strict-layout-evidence.json",
+    "docs/design-review/screenshots/strict-v2-*",
     "npm run lint",
     "npm run build",
-    "npx tsc --noEmit",
-    "Deployed browser route sweep at 1440x1000 and 390x844"
+    "npx tsc --noEmit"
   ],
   "deployedVerification": {
     "url": "https://www.liamdiethrich.com",
-    "commit": "f4258fd4d93b2e2b3909064f7881a5d0d7b8e009",
+    "commit": null,
     "platform": "Vercel",
-    "deploymentStatus": "success",
-    "verifiedAt": "2026-07-10",
-    "routeBreakpointChecks": 26,
-    "failures": 0
+    "deploymentStatus": "pending",
+    "verifiedAt": null,
+    "routeBreakpointChecks": 0,
+    "failures": null
   },
-  "externalBlockers": [],
+  "externalBlockers": [
+    "Deployment of the strict-v2 audit changes is pending."
+  ],
   "safetyConfirmations": [
-    "The deployed Vercel site was verified directly at https://www.liamdiethrich.com after commit f4258fd completed deployment.",
+    "No deployed success is claimed for strict-v2 until Vercel and the public URL are verified after push.",
     "No live payment, account, or outbound message submission was enabled or tested.",
     "Contact validation was tested only with an invalid empty submit, so no mailto draft was launched intentionally.",
     "Decorative offscreen logo images are clipped by overflow-hidden containers and do not create document horizontal overflow."

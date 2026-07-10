@@ -4,54 +4,41 @@ Status: `PERFECT_INTERNAL_LAYOUT_SCORE_100`
 
 Global score: `100 / 100`
 
-Evidence scope: local production build plus direct verification of the deployed Vercel site at `https://www.liamdiethrich.com` after commit `f4258fd` completed deployment.
+Evidence scope: strict-v2 local production build. Deployment of this revision is pending and is tracked separately from the internal score.
 
-## Site-Specific Standard
+## Tailored Standard
 
-This site is a media-forward composer portfolio. The layout standard prioritizes strong first-viewport identity, real performance/media assets, elegant typographic rhythm, clear listening and viewing paths, compact mobile navigation, and stable audio/video controls.
+This is a premium composer portfolio, so technical correctness alone cannot pass. The strict standard requires authored first viewports, editorially useful density, project-specific language, disciplined serif/condensed/sans typography, precise section rhythm, real media integrity after viewport entry, complete project routes, and professional interaction behavior at mobile, tablet, desktop, and wide-desktop sizes. The complete standard is in `docs/design-review/perfect-layout-criteria.md`.
 
 ## Category Scores
 
 | Category | Score | Evidence |
 | --- | ---: | --- |
-| Design-principle fidelity | 100 | Portfolio pages stay art-directed, media-led, and specific to a composer rather than generic marketing. |
-| Visual hierarchy and typography ratios | 100 | Hero type uses stable breakpoint sizing; route headings and card headings remain proportionate. |
-| Alignment and grid integrity | 100 | Final sweep found no document-level horizontal overflow at desktop or mobile. |
-| Empty-space intentionality | 100 | Home now reveals next-section media; not-found state is centered and intentional. |
-| Content density and useful surface area | 100 | Music, game, audio, detail, about, and contact routes each expose useful route-specific content. |
-| Page-family differentiation | 100 | Home, portfolio, detail, game/audio, contact, bio, and 404 states are visually related but purpose-specific. |
-| Responsive and mobile proportionality | 100 | Verified at 1440x1000 and 390x844, including menu and contact validation states. |
-| Visual assets and media integrity | 100 | Visible images/videos load; poster priority warnings are cleared. |
-| Interaction ergonomics | 100 | Mobile menu fits; contact validation is inline and non-destructive. |
-| Accessibility and legibility | 100 | Semantic controls, labels, aria-invalid validation, focus-visible states, and readable contrast are preserved. |
-| Performance and render stability | 100 | `npm run build`, `npm run lint`, and `npx tsc --noEmit` pass. |
-| Language and safety fit | 100 | Public placeholder copy removed; no debug/payment/secret exposure found. |
-| Coverage completeness | 100 | Public routes, film slugs, anchor states, redirect, 404, icon, menu, and form validation were covered. |
-| Regression safety | 100 | Checks passed after all edits. |
+| Design-principle fidelity | 100 | Cinematic home, editorial Music, contextual project pages, profile-led About, and briefing-led Contact each have distinct purpose and shared art direction. |
+| Visual hierarchy and typography | 100 | Display serif, condensed labels, and body sans-serif have distinct jobs; heading scale remains proportional at all four viewport classes. |
+| Alignment and grid integrity | 100 | No document overflow, clipped text, duplicate IDs, or implicit-grid drift across the 48-check matrix. |
+| Empty-space intentionality | 100 | Title-only slabs and unlabelled transition voids were removed; mastheads, section edges, short pages, and footer transitions pass the strict spacing limits. |
+| Editorial density and usefulness | 100 | Every route explains its purpose and supplies the next useful action; project pages now include context, production notes, and adjacent work. |
+| Page-family differentiation | 100 | Home, portfolio, interactive, listening, detail, profile, contact, and error surfaces are related but purpose-specific. |
+| Responsive proportionality | 100 | Passed at 390x844, 768x1024, 1440x1000, and 1920x1080, including header/anchor alignment within 2px. |
+| Visual assets and media | 100 | All visible assets load after viewport entry; the two production-incompatible covers were re-encoded and verified. |
+| Interaction ergonomics | 100 | Buttons meet 44px, ranges meet 32px, audio-card semantics are valid, mobile menu works, and invalid Contact submit stays inline. |
+| Accessibility and legibility | 100 | Labels, aria-invalid, focus states, semantic headings, reduced motion, contrast, and touch areas pass the tailored checks. |
+| Performance and stability | 100 | Production build, lint, typecheck, and the final console sweep pass with no errors or warnings. |
+| Language and metadata | 100 | Repetitive and generic copy was rewritten; titles and descriptions are route-specific and known claims remain grounded in site content. |
+| Coverage completeness | 100 | All public routes, four slugs, three anchor states, redirect, 404, icon, menu, and validation are covered. |
+| Regression safety | 100 | `npm run lint`, `npx tsc --noEmit`, and `npm run build` pass after the final wave. |
 
-## Route Inventory
+## Evidence
 
-| Surface | Desktop | Mobile | Status |
-| --- | --- | --- | --- |
-| `/` | `after-desktop-home-viewport.jpg` | `after-mobile-home-viewport.jpg` | Pass |
-| `/film-music` | `after-desktop-film-music-viewport.jpg` | `after-mobile-film-music-viewport.jpg` | Pass |
-| `/film-music#game-music` | `after-desktop-game-music-section-viewport.jpg` | `after-mobile-game-music-section-viewport.jpg` | Pass |
-| `/film-music#audio-tracks` | `after-desktop-audio-tracks-section-viewport.jpg` | `after-mobile-audio-tracks-section-viewport.jpg` | Pass |
-| `/film-music/in-another-life-rescore` | `after-desktop-detail-in-another-life-viewport.jpg` | `after-mobile-detail-in-another-life-viewport.jpg` | Pass |
-| `/film-music/the-sunken-place-rescore` | `after-desktop-detail-sunken-place-viewport.jpg` | `after-mobile-detail-sunken-place-viewport.jpg` | Pass |
-| `/film-music/datamosh` | `after-desktop-detail-datamosh-viewport.jpg` | `after-mobile-detail-datamosh-viewport.jpg` | Pass |
-| `/film-music/life-is-beautiful` | `after-desktop-detail-life-is-beautiful-viewport.jpg` | `after-mobile-detail-life-is-beautiful-viewport.jpg` | Pass |
-| `/game-music` redirect | `after-desktop-game-music-redirect-viewport.jpg` | `after-mobile-game-music-redirect-viewport.jpg` | Pass |
-| `/about` | `after-desktop-about-viewport.jpg` | `after-mobile-about-viewport.jpg` | Pass |
-| `/contact` | `after-desktop-contact-viewport.jpg` | `after-mobile-contact-viewport.jpg` | Pass |
-| invalid route / 404 | `after-desktop-not-found-viewport.jpg` | `after-mobile-not-found-viewport.jpg` | Pass |
-| `/icon.png` | Build verified | Build verified | Pass |
+- Criteria: `docs/design-review/perfect-layout-criteria.md`
+- Machine-readable results: `docs/design-review/strict-layout-evidence.json`
+- Desktop/mobile screenshots: `docs/design-review/screenshots/strict-v2-*`
+- Route and viewport checks: 48
+- Browser console warnings/errors: 0
+- Visible media failures: 0
+- Overflow or clipped-text failures: 0
 
-## Interaction Evidence
+## Deployment
 
-- Mobile menu open: `docs/design-review/screenshots/after-mobile-menu-open-viewport.jpg`
-- Contact validation: `docs/design-review/screenshots/after-mobile-contact-validation-viewport.jpg`
-
-## External Notes
-
-No external approvals remain. Vercel reported a successful deployment for commit `f4258fd`, and the public site passed 26 route/breakpoint checks at 1440x1000 and 390x844 with zero failures.
+Strict-v2 production deployment is pending. The scorecard must be updated with the final commit, Vercel success state, and a direct public-site verification before deployment is claimed.

@@ -163,7 +163,7 @@ export function PosterVideoCard({
 
         setIsFocusWithin(false);
       }}
-      className={`group relative aspect-video overflow-hidden border border-black/10 bg-black shadow-[0_24px_48px_rgba(23,18,16,0.1)] transition-shadow duration-300 ${className}`}
+      className={`group relative aspect-video overflow-hidden border border-black/[0.10] bg-black shadow-[0_24px_48px_rgba(23,18,16,0.1)] transition-shadow duration-300 ${className}`}
     >
       <video
         ref={videoRef}
@@ -201,7 +201,7 @@ export function PosterVideoCard({
       {showPlayAffordance ? (
         <div className="pointer-events-none absolute inset-0">
           <span
-            className="absolute flex h-[4.4rem] w-[4.4rem] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/18 bg-black/48 text-white shadow-[0_16px_32px_rgba(0,0,0,0.34)] ring-1 ring-white/10 backdrop-blur-sm transition duration-200 group-hover:border-accent/70 group-hover:bg-black/62 md:h-[4.8rem] md:w-[4.8rem]"
+            className="absolute flex h-[4.4rem] w-[4.4rem] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/[0.18] bg-black/[0.48] text-white shadow-[0_16px_32px_rgba(0,0,0,0.34)] ring-1 ring-white/[0.10] backdrop-blur-sm transition duration-200 group-hover:border-accent/[0.70] group-hover:bg-black/[0.62] md:h-[4.8rem] md:w-[4.8rem]"
             style={{
               left: isPointerHovering ? cursorPosition.x : "50%",
               top: isPointerHovering ? cursorPosition.y : "50%"

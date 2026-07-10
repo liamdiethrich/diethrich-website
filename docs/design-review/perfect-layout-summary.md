@@ -2,16 +2,10 @@
 
 `PERFECT_INTERNAL_LAYOUT_SCORE_100`
 
-The composer portfolio now reaches a local internal layout score of 100. The home hero keeps its strong media-first identity while exposing the first portfolio cards in the initial viewport on desktop and mobile. The not-found page no longer exposes placeholder language and now uses centered, intentional empty space. Above-the-fold poster images have priority hints, clearing the browser warning sweep.
+The audit was rebuilt around a stricter portfolio-specific standard. Technical fit no longer suffices: title-only mastheads, unlabelled whitespace, incomplete project routes, repetitive copy, accidental transparency, undersized controls, or media that fails only after entering the viewport all block 100.
 
-Evidence was gathered from the local production build at 1440x1000 and 390x844, plus mobile menu and contact validation checks. Raw browser evidence is saved in `docs/design-review/layout-evidence-raw.json` and `docs/design-review/audio-anchor-evidence.json`.
+The strict-v2 revision replaces empty masthead bands with editorially useful introductions and navigation; gives the home work grid a visible purpose; adds description, production context, and continuation to every project page; rewrites About and Contact around useful visitor questions; expands the footer; adds route-specific metadata; fixes the scrolled header’s missing background; restores intended opacity tokens; enlarges audio-control hit areas; and re-encodes two covers that failed in production.
 
-The completed audit was deployed through Vercel from commit `f4258fd` and verified directly at `https://www.liamdiethrich.com` on July 10, 2026. A 26-check production sweep covered all 13 audited surfaces at desktop and mobile sizes with zero overflow, broken-image, unlabeled-control, or stale-placeholder failures.
+Local evidence covers 12 route states across four viewport classes for 48 checks, plus mobile-menu and invalid-contact-submit interactions. The final console sweep, visible-asset checks, overflow checks, lint, typecheck, and production build all pass.
 
-Checks run:
-
-- `npm run lint`
-- `npm run build`
-- `npx tsc --noEmit`
-
-Deployment status: verified successful on the public production URL.
+Deployment status: pending. No strict-v2 deployed success is claimed until Vercel and the public URL are verified after push.

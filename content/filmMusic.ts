@@ -5,6 +5,7 @@ export type FilmMusicItem = {
   videoUrl?: string;
   embedUrl?: string;
   posterImage?: string;
+  description: string;
   homeCaption?: string;
 };
 
@@ -22,7 +23,8 @@ export const filmMusicItems: FilmMusicItem[] = [
     title: "In Another Life (Rescore)",
     videoUrl: "/video/featured/in-another-life-rescore.mp4",
     posterImage: "/images/featured/in-another-life-poster-widescreen.jpg",
-    homeCaption: "Recorded with the RTVE Symphony Orchestra at Teatro Verdi"
+    description: "A lyrical orchestral rescore built around memory, restraint, and the scene’s emotional turn.",
+    homeCaption: "Recorded with the RTVE Symphony Orchestra at Teatro Verdi."
   },
   {
     slug: "the-sunken-place-rescore",
@@ -30,14 +32,16 @@ export const filmMusicItems: FilmMusicItem[] = [
     title: "The Sunken Place (Rescore)",
     videoUrl: "/video/film-music/the-sunken-place-rescore.mp4",
     posterImage: "/images/film-music/the-sunken-place-poster-widescreen.jpg",
-    homeCaption: ""
+    description: "A psychological-horror rescore shaped around tension, disorientation, and controlled escalation.",
+    homeCaption: "A new score for a scene from Jordan Peele’s Get Out."
   },
   {
     slug: "datamosh",
     title: "DataMosh",
     videoUrl: "/video/film-music/datamosh.mp4",
     posterImage: "/images/film-music/datamosh-poster-widescreen.jpg",
-    homeCaption: "Recorded by Ex Ibex"
+    description: "An original screen-music collaboration presented with its complete visual sequence.",
+    homeCaption: "Music recorded by Ex Ibex."
   },
   {
     slug: "life-is-beautiful",
@@ -45,7 +49,8 @@ export const filmMusicItems: FilmMusicItem[] = [
     title: "Goodbye, My Son (Rescore)",
     videoUrl: "/video/featured/life-is-beautiful-scene-final.mp4",
     posterImage: "/images/featured/life-is-beautiful-poster-widescreen.jpg",
-    homeCaption: "Recorded with a 52-piece orchestra at the Eastwood Scoring Stage at Warner Brothers Studios"
+    description: "An orchestral rescore that follows the scene from tenderness into urgency without losing its human scale.",
+    homeCaption: "Recorded with a 52-piece orchestra at the Eastwood Scoring Stage at Warner Bros. Studios."
   }
 ];
 

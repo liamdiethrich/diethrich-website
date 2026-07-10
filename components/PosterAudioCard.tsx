@@ -72,7 +72,7 @@ export function PosterAudioCard({ track, priority = false }: PosterAudioCardProp
   };
 
   return (
-    <article className="overflow-hidden border border-white/10 bg-[#181514] text-ivory shadow-[0_22px_44px_rgba(0,0,0,0.24)]">
+    <article className="overflow-hidden border border-white/[0.10] bg-[#181514] text-ivory shadow-[0_22px_44px_rgba(0,0,0,0.24)]">
       <div className="relative aspect-[4/5] overflow-hidden bg-black">
         <Image
           src={track.image}
@@ -83,19 +83,19 @@ export function PosterAudioCard({ track, priority = false }: PosterAudioCardProp
           className="object-cover"
         />
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(12,12,14,0.04)_0%,rgba(12,12,14,0.18)_40%,rgba(12,12,14,0.62)_100%)]" />
-        <span className="absolute bottom-3 right-3 border border-white/12 bg-black/58 px-3 py-1.5 font-heading text-[0.92rem] uppercase tracking-[0.16em] text-ivory/76 backdrop-blur-sm md:bottom-4 md:right-4">
+        <span className="absolute bottom-3 right-3 border border-white/[0.12] bg-black/[0.58] px-3 py-1.5 font-heading text-[0.92rem] uppercase tracking-[0.16em] text-ivory/[0.76] backdrop-blur-sm md:bottom-4 md:right-4">
           {formatDuration(duration)}
         </span>
       </div>
 
       <div className="space-y-4 p-4 md:p-5">
         <div className="space-y-2">
-          <p className="font-heading text-[0.96rem] uppercase tracking-[0.18em] text-accent/92">{track.mood}</p>
+          <p className="font-heading text-[0.96rem] uppercase tracking-[0.18em] text-accent/[0.92]">{track.mood}</p>
           <h3 className="font-display text-[1.68rem] leading-[0.96] text-ivory md:text-[2rem]">{track.title}</h3>
         </div>
 
-        <div className="border-t border-white/8 pt-3.5">
-          <div className="mb-2 flex items-center justify-between gap-3 text-[0.92rem] uppercase tracking-[0.12em] text-ivory/42">
+        <div className="border-t border-white/[0.08] pt-3.5">
+          <div className="mb-2 flex items-center justify-between gap-3 text-[0.92rem] uppercase tracking-[0.12em] text-ivory/[0.42]">
             <div className="font-heading">{isPlaying ? "Playing" : "Ready"}</div>
             <div>
               {formatDuration(currentTime)} / {formatDuration(duration)}
@@ -119,7 +119,7 @@ export function PosterAudioCard({ track, priority = false }: PosterAudioCardProp
           type="button"
           onClick={togglePlay}
           aria-label={isPlaying ? `Pause ${track.title}` : `Play ${track.title}`}
-          className="inline-flex min-h-11 items-center justify-center rounded-full border border-accent/60 px-5 font-heading text-[0.98rem] uppercase tracking-[0.16em] text-accent transition hover:bg-accent hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          className="inline-flex min-h-11 items-center justify-center rounded-full border border-accent/[0.60] px-5 font-heading text-[0.98rem] uppercase tracking-[0.16em] text-accent transition hover:bg-accent hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           {isPlaying ? "Pause" : "Play"}
         </button>

@@ -1,0 +1,61 @@
+{
+  "status": "PERFECT_INTERNAL_LAYOUT_SCORE_100",
+  "evidenceScope": "Local production build",
+  "auditedAt": "2026-07-10",
+  "criteria": "docs/design-review/perfect-layout-criteria.md",
+  "viewports": [
+    { "name": "mobile", "width": 390, "height": 844 },
+    { "name": "tablet", "width": 768, "height": 1024 },
+    { "name": "desktop", "width": 1440, "height": 1000 },
+    { "name": "wide", "width": 1920, "height": 1080 }
+  ],
+  "routeAndViewportChecks": 48,
+  "routeStates": [
+    "/",
+    "/film-music",
+    "/film-music#game-music",
+    "/film-music#audio-tracks",
+    "/film-music/in-another-life-rescore",
+    "/film-music/the-sunken-place-rescore",
+    "/film-music/datamosh",
+    "/film-music/life-is-beautiful",
+    "/game-music",
+    "/about",
+    "/contact",
+    "/layout-audit-not-found"
+  ],
+  "results": {
+    "documentOverflowFailures": 0,
+    "visibleAssetFailures": 0,
+    "clippedTextFailures": 0,
+    "duplicateIdFailures": 0,
+    "unlabeledFieldFailures": 0,
+    "undersizedButtonFailures": 0,
+    "undersizedRangeControlFailures": 0,
+    "consoleWarningsOrErrors": 0,
+    "routeHeadingFailures": 0,
+    "missingFooterFailures": 0
+  },
+  "interactionChecks": {
+    "mobileMenu": "pass — unique control, aria-expanded true, body scroll locked, no overflow",
+    "invalidContactSubmit": "pass — name, email, and message errors shown inline without navigation",
+    "anchorAlignment": "pass — film, game, and additional-music sections align to within 2px of the fixed header edge"
+  },
+  "mediaChecks": {
+    "lazyLoadingPolicy": "Below-fold images are evaluated after entering the viewport, not while intentionally deferred.",
+    "reencodedCovers": [
+      "public/images/film-music/audio-tracks/final-descent.jpg",
+      "public/images/film-music/audio-tracks/serpents-uncoil.jpg"
+    ],
+    "visibleFailuresAfterViewportEntry": 0
+  },
+  "commands": [
+    "npm run lint",
+    "npx tsc --noEmit",
+    "npm run build"
+  ],
+  "deployment": {
+    "status": "pending",
+    "url": "https://www.liamdiethrich.com"
+  }
+}

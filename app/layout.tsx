@@ -24,8 +24,11 @@ const cormorantGaramond = Cormorant_Garamond({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://liamdiethrich.com"),
-  title: "Liam Diethrich",
-  description: "Media and Concert Composer",
+  title: {
+    default: "Liam Diethrich | Composer & Violinist",
+    template: "%s | Liam Diethrich"
+  },
+  description: "Award-winning music for film, games, and the concert stage by composer and violinist Liam Diethrich.",
   icons: {
     icon: "/icon.png"
   },
@@ -33,8 +36,8 @@ export const metadata: Metadata = {
     canonical: "/"
   },
   openGraph: {
-    title: "Liam Diethrich",
-    description: "Media and Concert Composer",
+    title: "Liam Diethrich | Composer & Violinist",
+    description: "Award-winning music for film, games, and the concert stage.",
     url: "https://liamdiethrich.com",
     siteName: "Liam Diethrich",
     type: "website"

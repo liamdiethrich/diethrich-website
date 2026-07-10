@@ -53,22 +53,22 @@ export function Header() {
   const transparentHomeHeader = pathname === "/" && !isScrolled && !mobileMenuOpen;
   const shellClassName = transparentHomeHeader
     ? "border-transparent bg-transparent text-ivory"
-    : "border-b border-black/10 bg-paper/92 text-ink shadow-[0_16px_36px_rgba(23,18,16,0.08)] backdrop-blur-xl";
+    : "border-b border-black/[0.10] bg-paper/[0.92] text-ink shadow-[0_16px_36px_rgba(23,18,16,0.08)] backdrop-blur-xl";
   const linkClassName = transparentHomeHeader
-    ? "text-ivory/78 hover:text-ivory"
-    : "text-ink/72 hover:text-ink";
+    ? "text-ivory/[0.78] hover:text-ivory"
+    : "text-ink/[0.72] hover:text-ink";
   const buttonClassName = transparentHomeHeader
-    ? "border-white/18 text-ivory hover:border-accent hover:bg-white/6"
-    : "border-black/10 text-ink hover:border-accent hover:bg-white/45";
+    ? "border-white/[0.18] text-ivory hover:border-accent hover:bg-white/[0.06]"
+    : "border-black/[0.10] text-ink hover:border-accent hover:bg-white/[0.45]";
   const socialButtonClassName = transparentHomeHeader
-    ? "border-white/18 bg-white/[0.02] text-ivory hover:border-accent hover:bg-white/6"
-    : "border-black/10 bg-white/35 text-ink hover:border-accent hover:bg-white/60";
+    ? "border-white/[0.18] bg-white/[0.02] text-ivory hover:border-accent hover:bg-white/[0.06]"
+    : "border-black/[0.10] bg-white/[0.35] text-ink hover:border-accent hover:bg-white/[0.60]";
   const desktopDropdownShellClassName = transparentHomeHeader
-    ? "border-white/12 bg-[rgba(23,18,16,0.92)] text-ivory shadow-[0_18px_40px_rgba(0,0,0,0.28)] backdrop-blur-xl"
-    : "border-black/10 bg-[#f8f3ea] text-ink shadow-[0_18px_40px_rgba(23,18,16,0.08)]";
+    ? "border-white/[0.12] bg-[rgba(23,18,16,0.92)] text-ivory shadow-[0_18px_40px_rgba(0,0,0,0.28)] backdrop-blur-xl"
+    : "border-black/[0.10] bg-[#f8f3ea] text-ink shadow-[0_18px_40px_rgba(23,18,16,0.08)]";
   const desktopDropdownLinkClassName = transparentHomeHeader
-    ? "text-ivory/74 hover:text-accent"
-    : "text-ink/76 hover:text-accent";
+    ? "text-ivory/[0.74] hover:text-accent"
+    : "text-ink/[0.76] hover:text-accent";
 
   const handleMobileNavClick = (event: MouseEvent<HTMLAnchorElement>, href: string) => {
     if (pathname === href) {
@@ -223,23 +223,23 @@ export function Header() {
       </Container>
 
       {mobileMenuOpen ? (
-        <div className="border-t border-black/10 bg-paper text-ink shadow-[0_22px_40px_rgba(23,18,16,0.08)] lg:hidden">
+        <div className="border-t border-black/[0.10] bg-paper text-ink shadow-[0_22px_40px_rgba(23,18,16,0.08)] lg:hidden">
           <Container className="max-w-none px-4 sm:px-5">
             <div className="flex min-h-[calc(100svh-76px)] flex-col justify-between py-6">
-              <nav aria-label="Mobile primary" className="flex flex-col border-t border-black/10">
+              <nav aria-label="Mobile primary" className="flex flex-col border-t border-black/[0.10]">
                 {siteConfig.navLinks.map((item) => {
                   const active = isActivePath(pathname, item.href);
                   const showMusicDropdown = item.href === "/film-music" && musicSectionLinks.length > 0;
 
                   if (showMusicDropdown) {
                     return (
-                      <div key={item.href} className="border-b border-black/10 py-5">
+                      <div key={item.href} className="border-b border-black/[0.10] py-5">
                         <Link
                           href={item.href}
                           onClick={(event) => handleMobileNavClick(event, item.href)}
                           aria-current={active ? "page" : undefined}
                           className={`block font-heading text-[1.14rem] uppercase tracking-[0.18em] transition ${
-                            active ? "text-accent" : "text-ink/82"
+                            active ? "text-accent" : "text-ink/[0.82]"
                           }`}
                         >
                           {item.label}
@@ -250,7 +250,7 @@ export function Header() {
                               key={sectionLink.href}
                               href={sectionLink.href}
                               onClick={() => setMobileMenuOpen(false)}
-                              className="font-heading text-[0.98rem] uppercase tracking-[0.16em] text-ink/66 transition hover:text-accent"
+                              className="font-heading text-[0.98rem] uppercase tracking-[0.16em] text-ink/[0.66] transition hover:text-accent"
                             >
                               {sectionLink.label}
                             </Link>
@@ -266,8 +266,8 @@ export function Header() {
                       href={item.href}
                       onClick={(event) => handleMobileNavClick(event, item.href)}
                       aria-current={active ? "page" : undefined}
-                      className={`border-b border-black/10 py-5 font-heading text-[1.14rem] uppercase tracking-[0.18em] transition ${
-                        active ? "text-accent" : "text-ink/82"
+                      className={`border-b border-black/[0.10] py-5 font-heading text-[1.14rem] uppercase tracking-[0.18em] transition ${
+                        active ? "text-accent" : "text-ink/[0.82]"
                       }`}
                     >
                       {item.label}
@@ -280,7 +280,7 @@ export function Header() {
                 <Link
                   href={siteConfig.contactUrl}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-ink/12 bg-white/50 px-6 font-heading text-[0.98rem] uppercase tracking-[0.18em] text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.6)] transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-ink/[0.12] bg-white/[0.50] px-6 font-heading text-[0.98rem] uppercase tracking-[0.18em] text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.6)] transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
                   Contact
                 </Link>
