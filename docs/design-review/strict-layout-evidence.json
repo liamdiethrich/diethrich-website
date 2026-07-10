@@ -1,6 +1,6 @@
 {
   "status": "PERFECT_INTERNAL_LAYOUT_SCORE_100",
-  "evidenceScope": "Local production build",
+  "evidenceScope": "Local production build and deployed production site",
   "auditedAt": "2026-07-10",
   "criteria": "docs/design-review/perfect-layout-criteria.md",
   "viewports": [
@@ -55,7 +55,16 @@
     "npm run build"
   ],
   "deployment": {
-    "status": "pending",
-    "url": "https://www.liamdiethrich.com"
+    "status": "success",
+    "url": "https://www.liamdiethrich.com",
+    "commit": "bb501afc640ac71de373c6b6be33af808376f8e1",
+    "platformChecks": "Vercel deployment completed",
+    "publicRouteAndViewportChecks": 24,
+    "publicFailuresAfterSettle": 0,
+    "publicConsoleWarningsOrErrors": 0,
+    "formerBrokenCoverResponses": {
+      "final-descent": "200 image/jpeg",
+      "serpents-uncoil": "200 image/jpeg"
+    }
   }
 }

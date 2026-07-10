@@ -1,6 +1,6 @@
 # Perfect Layout Issue Bank
 
-Status: no internal blockers remain. Strict-v2 deployment verification is pending.
+Status: no internal or deployment blockers remain.
 
 | Issue | Status | Evidence |
 | --- | --- | --- |
@@ -25,4 +25,4 @@ Status: no internal blockers remain. Strict-v2 deployment verification is pendin
 | Audio cards used button semantics around nested interactive controls. | Fixed | Card-level button semantics were removed; dedicated play and seek controls remain labelled and keyboard accessible. |
 | Final Descent and Serpents Uncoil covers failed in the deployed image optimizer. | Fixed locally | Both JPEGs were re-encoded; local visible-asset checks pass. Production verification remains part of deployment signoff. |
 | Anchor states left a strip of the previous section below the fixed header. | Fixed | Mobile and desktop section edges align within 2px of the fixed header edge. |
-| Strict-v2 is not yet on the public site. | Pending external step | Commit, Vercel success, and direct public-site verification are required before final deployment signoff. |
+| Strict-v2 was not yet on the public site. | Fixed | Vercel completed commit `bb501af`; the public site passed the deployed route sweep, settled anchor/media checks, and both corrected optimizer URLs return valid JPEGs. |

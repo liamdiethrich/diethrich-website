@@ -2,7 +2,7 @@
   "status": "PERFECT_INTERNAL_LAYOUT_SCORE_100",
   "globalScore": 100,
   "auditedAt": "2026-07-10",
-  "evidenceScope": "Strict-v2 local production build; updated deployment pending",
+  "evidenceScope": "Strict-v2 local production build and deployed production site at https://www.liamdiethrich.com",
   "routeCount": 13,
   "routes": [
     {
@@ -174,22 +174,21 @@
     "docs/design-review/screenshots/strict-v2-*",
     "npm run lint",
     "npm run build",
-    "npx tsc --noEmit"
+    "npx tsc --noEmit",
+    "Deployed strict-v2 browser sweep at 390x844 and 1440x1000"
   ],
   "deployedVerification": {
     "url": "https://www.liamdiethrich.com",
-    "commit": null,
+    "commit": "bb501afc640ac71de373c6b6be33af808376f8e1",
     "platform": "Vercel",
-    "deploymentStatus": "pending",
-    "verifiedAt": null,
-    "routeBreakpointChecks": 0,
-    "failures": null
+    "deploymentStatus": "success",
+    "verifiedAt": "2026-07-10",
+    "routeBreakpointChecks": 24,
+    "failures": 0
   },
-  "externalBlockers": [
-    "Deployment of the strict-v2 audit changes is pending."
-  ],
+  "externalBlockers": [],
   "safetyConfirmations": [
-    "No deployed success is claimed for strict-v2 until Vercel and the public URL are verified after push.",
+    "Vercel reported success for strict-v2 commit bb501af, and the deployed public site was verified directly on mobile and desktop.",
     "No live payment, account, or outbound message submission was enabled or tested.",
     "Contact validation was tested only with an invalid empty submit, so no mailto draft was launched intentionally.",
     "Decorative offscreen logo images are clipped by overflow-hidden containers and do not create document horizontal overflow."

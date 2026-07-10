@@ -4,7 +4,7 @@ Status: `PERFECT_INTERNAL_LAYOUT_SCORE_100`
 
 Global score: `100 / 100`
 
-Evidence scope: strict-v2 local production build. Deployment of this revision is pending and is tracked separately from the internal score.
+Evidence scope: strict-v2 local production build plus direct verification of the deployed Vercel site at `https://www.liamdiethrich.com` for commit `bb501af`.
 
 ## Tailored Standard
 
@@ -41,4 +41,4 @@ This is a premium composer portfolio, so technical correctness alone cannot pass
 
 ## Deployment
 
-Strict-v2 production deployment is pending. The scorecard must be updated with the final commit, Vercel success state, and a direct public-site verification before deployment is claimed.
+Vercel completed strict-v2 commit `bb501af`. The public site passed 24 mobile/desktop route-state checks after media and smooth-scroll settle, the final console was clean, and both formerly broken image-optimizer URLs returned `200 image/jpeg`.
