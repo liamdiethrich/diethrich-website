@@ -4,7 +4,7 @@ import { Container } from "@/components/Container";
 import { dataMosh } from "@/content/filmMusic";
 import { layeredIntensityDemoTrack } from "@/content/gameMusic";
 import { siteConfig } from "@/content/site";
-import { emergingFromTheCave, fractured } from "@/content/work";
+import { fractured, tranquility } from "@/content/work";
 
 type SelectedWork = {
   title: string;
@@ -16,23 +16,23 @@ type SelectedWork = {
 const selectedWorks: SelectedWork[] = [
   {
     title: fractured.title,
-    credit: "Performed by the Juilliard Orchestra.",
+    credit: "Opening excerpt from a work premiered by the Juilliard Orchestra.",
     href: `${siteConfig.workUrl}#${fractured.id}`
   },
   {
-    title: emergingFromTheCave.title,
-    credit: "360-degree ambisonic installation at Juilliard.",
-    href: `${siteConfig.workUrl}#${emergingFromTheCave.id}`
+    title: tranquility.title,
+    credit: tranquility.credit,
+    href: `${siteConfig.workUrl}#${tranquility.id}`
   },
   {
-    title: dataMosh.title,
-    credit: dataMosh.credit,
-    href: `/film-music/${dataMosh.slug}`,
+    title: "Scored to Picture",
+    credit: "Watch video clips I’ve scored.",
+    href: `${siteConfig.workUrl}#film-work`,
     image: dataMosh.posterImage
   },
   {
     title: layeredIntensityDemoTrack.title,
-    credit: "An adaptive game cue with three synchronized layers.",
+    credit: "An adaptive game cue. Crossfade between three synchronized layers.",
     href: `${siteConfig.workUrl}#game-music`,
     image: layeredIntensityDemoTrack.posterImage
   }

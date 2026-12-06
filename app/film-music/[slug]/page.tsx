@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/Container";
+import { ScreenClipAudio } from "@/components/AudioSample";
 import { PosterVideoCard } from "@/components/PosterVideoCard";
 import { filmMusicItems } from "@/content/filmMusic";
 import { pageMetadata, siteConfig } from "@/content/site";
@@ -85,6 +86,7 @@ export default async function FilmDetailPage({ params }: FilmDetailPageProps) {
               />
             </div>
           ) : null}
+          {item.audioUrl ? <ScreenClipAudio src={item.audioUrl} title={item.title} /> : null}
         </Container>
       </section>
 

@@ -715,7 +715,7 @@ export function LayeredIntensityPlayer({ track }: LayeredIntensityPlayerProps) {
               <button
                 type="button"
                 onClick={togglePrimaryTransport}
-                aria-label={isPlaying ? "Pause layered intensity demo" : "Play layered intensity demo"}
+                aria-label={isPlaying ? `Pause ${track.title}` : `Play ${track.title}`}
                 className="flex h-12 w-12 items-center justify-center rounded-full border border-accent/[0.60] text-accent transition hover:bg-accent hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 {isPlaying ? (
@@ -733,7 +733,7 @@ export function LayeredIntensityPlayer({ track }: LayeredIntensityPlayerProps) {
               <button
                 type="button"
                 onClick={play}
-                aria-label="Play layered intensity demo"
+                aria-label={`Play ${track.title}`}
                 className="min-h-11 rounded-full border border-accent/[0.60] px-4 py-2 font-heading text-[0.96rem] uppercase tracking-[0.14em] text-accent transition hover:bg-accent hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 Play
@@ -741,7 +741,7 @@ export function LayeredIntensityPlayer({ track }: LayeredIntensityPlayerProps) {
               <button
                 type="button"
                 onClick={pause}
-                aria-label="Pause layered intensity demo"
+                aria-label={`Pause ${track.title}`}
                 className="min-h-11 rounded-full border border-white/[0.14] px-4 py-2 font-heading text-[0.96rem] uppercase tracking-[0.14em] text-ivory/[0.72] transition hover:border-white/[0.26] hover:bg-white/[0.05] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 Pause
@@ -749,7 +749,7 @@ export function LayeredIntensityPlayer({ track }: LayeredIntensityPlayerProps) {
               <button
                 type="button"
                 onClick={stop}
-                aria-label="Restart layered intensity demo"
+                aria-label={`Restart ${track.title}`}
                 className="min-h-11 rounded-full border border-white/[0.14] px-4 py-2 font-heading text-[0.96rem] uppercase tracking-[0.14em] text-ivory/[0.72] transition hover:border-white/[0.26] hover:bg-white/[0.05] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 Restart

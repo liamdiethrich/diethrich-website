@@ -40,8 +40,8 @@ export const intensityDemoVideoLayers: IntensityLayerMap<string> = {
 
 export const layeredIntensityDemoTrack: LayeredTrack = {
   type: "layered",
-  title: "Layered Intensity Demo",
-  mood: "Adaptive Combat System",
+  title: "Ashes and Steel",
+  mood: "Adaptive Game Cue",
   layers: intensityDemoAudioLayers,
   videoLayers: intensityDemoVideoLayers,
   posterImage: "/images/game-music/ashes-and-steel.jpg",

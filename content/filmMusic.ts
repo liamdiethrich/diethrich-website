@@ -3,6 +3,7 @@ export type FilmMusicItem = {
   title: string;
   sourceTitle?: string;
   videoUrl?: string;
+  audioUrl?: string;
   embedUrl?: string;
   posterImage?: string;
   description: string;
@@ -21,6 +22,7 @@ export const dataMosh = {
   slug: "datamosh",
   title: "DataMosh",
   videoUrl: "/video/film-music/datamosh.mp4",
+  audioUrl: "/audio/screen/datamosh.m4a",
   posterImage: "/images/film-music/datamosh-poster-widescreen.jpg",
   description: "An original audiovisual collaboration.",
   credit: "Music recorded by Ex Ibex."
@@ -33,6 +35,7 @@ export const filmMusicItems: FilmMusicItem[] = [
     sourceTitle: "Everything Everywhere All at Once",
     title: "In Another Life (Rescore)",
     videoUrl: "/video/featured/in-another-life-rescore.mp4",
+    audioUrl: "/audio/screen/in-another-life.m4a",
     posterImage: "/images/featured/in-another-life-poster-widescreen.jpg",
     description: "A lyrical orchestral rescore for a scene about memory.",
     credit: "Recorded with the RTVE Symphony Orchestra at Teatro Verdi."
@@ -42,6 +45,7 @@ export const filmMusicItems: FilmMusicItem[] = [
     sourceTitle: "Get Out",
     title: "The Sunken Place (Rescore)",
     videoUrl: "/video/film-music/the-sunken-place-rescore.mp4",
+    audioUrl: "/audio/screen/the-sunken-place.m4a",
     posterImage: "/images/film-music/the-sunken-place-poster-widescreen.jpg",
     description: "A psychological-horror rescore shaped around tension, disorientation, and controlled escalation.",
     credit: "A new score for a scene from Jordan Peele’s Get Out."
@@ -51,6 +55,7 @@ export const filmMusicItems: FilmMusicItem[] = [
     sourceTitle: "Life Is Beautiful",
     title: "Goodbye, My Son (Rescore)",
     videoUrl: "/video/featured/life-is-beautiful-scene-final.mp4",
+    audioUrl: "/audio/screen/goodbye-my-son.m4a",
     posterImage: "/images/featured/life-is-beautiful-poster-widescreen.jpg",
     description: "An orchestral rescore that follows the scene from tenderness into urgency without losing its human scale.",
     credit: "Recorded with a 52-piece orchestra at the Eastwood Scoring Stage at Warner Bros. Studios."

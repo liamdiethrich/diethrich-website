@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Container } from "@/components/Container";
 import { SecondaryPageMasthead } from "@/components/SecondaryPageMasthead";
 import { pageMetadata, siteConfig } from "@/content/site";
-import { emergingFromTheCave, fractured } from "@/content/work";
+import { fractured } from "@/content/work";
 
 export const metadata = pageMetadata(
   "About",
@@ -37,9 +37,8 @@ export default function AboutPage() {
                 </p>
                 <p>
                   The Juilliard Orchestra premiered <a href={`${siteConfig.workUrl}#${fractured.id}`} className="italic underline underline-offset-4">Fractured</a>,
-                  and Amani Winds has performed his music. His composition{" "}
-                  <a href={`${siteConfig.workUrl}#${emergingFromTheCave.id}`} className="italic underline underline-offset-4">Emerging From the Cave</a>{" "}
-                  was presented in 360-degree ambisonic sound at Juilliard.
+                  and Amani Winds has performed his music. His work has also been presented in 360-degree
+                  ambisonic sound at Juilliard.
                 </p>
               </div>
 

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { FilmMusicItem } from "@/content/filmMusic";
+import { ScreenClipAudio } from "./AudioSample";
 import { PosterVideoCard } from "./PosterVideoCard";
 
 export function FilmGridItem({ item }: { item: FilmMusicItem }) {
@@ -33,6 +34,7 @@ export function FilmGridItem({ item }: { item: FilmMusicItem }) {
         ) : null}
         <p className="text-[1.1rem] leading-snug text-ink/[0.76]">{item.description}</p>
         {item.credit ? <p className="text-[1.03rem] leading-snug text-ink/[0.72]">{item.credit}</p> : null}
+        {item.audioUrl ? <ScreenClipAudio src={item.audioUrl} title={item.title} /> : null}
       </div>
     </article>
   );
