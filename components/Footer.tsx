@@ -12,19 +12,19 @@ export function Footer() {
               {siteConfig.siteName}
             </p>
             <p className="mt-4 max-w-[27rem] font-display text-[1.8rem] leading-[1.08] text-ivory/[0.86] md:text-[2.15rem]">
-              Music for film, games, and the concert stage.
+              Composer &amp; violinist
             </p>
             <Link
               href={siteConfig.contactUrl}
               className="mt-6 inline-flex min-h-11 items-center justify-center rounded-full border border-accent/[0.70] px-5 font-heading text-[0.94rem] uppercase tracking-[0.18em] text-accent transition hover:bg-accent hover:text-black"
             >
-              Start a conversation
+              Composition inquiries
             </Link>
           </div>
 
           <div className="lg:col-span-2 lg:col-start-8">
             <p className="font-heading text-[0.86rem] uppercase tracking-[0.2em] text-ivory/[0.38]">Explore</p>
-            <nav className="mt-4 grid gap-3">
+            <nav aria-label="Footer" className="mt-4 grid gap-3">
               {siteConfig.navLinks.map((item) => (
                 <Link
                   key={item.href}
@@ -77,7 +77,6 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-white/[0.08] pt-5 text-[0.86rem] uppercase tracking-[0.15em] text-ivory/[0.34] sm:flex-row sm:items-center sm:justify-between">
           <span>© 2026 Liam Diethrich</span>
-          <span>Composer · Violinist</span>
         </div>
       </Container>
     </footer>

@@ -26,7 +26,7 @@ export function SecondaryPageMasthead({
       <div className="pointer-events-none absolute -right-10 -top-24 h-[18rem] w-[18rem] rounded-full border border-black/[0.04]" />
       <Container className="max-w-none px-4 sm:px-5 md:px-[44px] xl:px-[60px]">
         <div className="relative border-t border-black/[0.10] pt-6 md:pt-7">
-          <div className="grid gap-8 md:gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,22rem)] lg:items-end lg:gap-x-16 xl:gap-x-20">
+          <div className="grid gap-5 md:gap-8 lg:grid-cols-[auto_minmax(0,1fr)] lg:items-center lg:gap-x-12">
             <div className="max-w-[52rem] space-y-4 md:space-y-5">
               {eyebrow ? (
                 <p className="font-heading text-[0.98rem] uppercase tracking-[0.2em] text-accent md:text-[1.02rem]">
@@ -47,7 +47,7 @@ export function SecondaryPageMasthead({
             </div>
 
             {aside ? (
-              <div className="space-y-5 border-t border-black/[0.10] pt-5 lg:justify-self-end lg:w-full lg:max-w-[22rem] lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+              <div className="space-y-5 border-t border-black/[0.10] pt-5 lg:justify-self-end lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
                 {aside}
               </div>
             ) : null}

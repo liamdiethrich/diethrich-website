@@ -20,10 +20,10 @@ export default function NotFound() {
             Back home
           </Link>
           <Link
-            href="/film-music"
+            href="/work"
             className="inline-flex min-h-12 items-center justify-center rounded-full border border-black/[0.12] bg-white/[0.45] px-8 py-3 font-heading text-[0.98rem] uppercase tracking-[0.14em] text-ink transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
-            Explore music
+            Explore Work
           </Link>
         </div>
       </Container>

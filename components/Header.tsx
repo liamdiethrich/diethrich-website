@@ -12,7 +12,11 @@ function isActivePath(pathname: string, href: string) {
     return pathname === "/";
   }
 
-  return pathname.startsWith(href);
+  if (href === siteConfig.workUrl && pathname.startsWith("/film-music/")) {
+    return true;
+  }
+
+  return pathname === href || pathname.startsWith(`${href}/`);
 }
 
 export function Header() {
@@ -20,12 +24,12 @@ export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const linkedIn = siteConfig.socialLinks.find((item) => item.label === "LinkedIn");
-  const musicSectionLinks = siteConfig.musicSectionLinks;
 
   useEffect(() => {
     const onScroll = () => {
-      const threshold = pathname === "/" ? Math.max(window.innerHeight - 180, 120) : 0;
-      setIsScrolled(window.scrollY > threshold);
+      const hero = document.getElementById("home-hero");
+      const header = document.getElementById("site-header");
+      setIsScrolled(!hero || hero.getBoundingClientRect().bottom <= (header?.offsetHeight ?? 0));
     };
 
     onScroll();
@@ -57,19 +61,13 @@ export function Header() {
   const linkClassName = transparentHomeHeader
     ? "text-ivory/[0.78] hover:text-ivory"
     : "text-ink/[0.72] hover:text-ink";
+  const activeLinkClassName = transparentHomeHeader ? "text-accent" : "text-ink";
   const buttonClassName = transparentHomeHeader
     ? "border-white/[0.18] text-ivory hover:border-accent hover:bg-white/[0.06]"
     : "border-black/[0.10] text-ink hover:border-accent hover:bg-white/[0.45]";
   const socialButtonClassName = transparentHomeHeader
     ? "border-white/[0.18] bg-white/[0.02] text-ivory hover:border-accent hover:bg-white/[0.06]"
     : "border-black/[0.10] bg-white/[0.35] text-ink hover:border-accent hover:bg-white/[0.60]";
-  const desktopDropdownShellClassName = transparentHomeHeader
-    ? "border-white/[0.12] bg-[rgba(23,18,16,0.92)] text-ivory shadow-[0_18px_40px_rgba(0,0,0,0.28)] backdrop-blur-xl"
-    : "border-black/[0.10] bg-[#f8f3ea] text-ink shadow-[0_18px_40px_rgba(23,18,16,0.08)]";
-  const desktopDropdownLinkClassName = transparentHomeHeader
-    ? "text-ivory/[0.74] hover:text-accent"
-    : "text-ink/[0.76] hover:text-accent";
-
   const handleMobileNavClick = (event: MouseEvent<HTMLAnchorElement>, href: string) => {
     if (pathname === href) {
       event.preventDefault();
@@ -82,7 +80,7 @@ export function Header() {
   };
 
   return (
-    <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${shellClassName}`}>
+    <header id="site-header" className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${shellClassName}`}>
       <Container className="max-w-none px-4 sm:px-5 md:px-[44px] xl:px-[60px]">
         <div className="flex min-h-[76px] items-center gap-3 md:min-h-[92px] md:gap-10">
           <Link
@@ -97,48 +95,14 @@ export function Header() {
           <nav aria-label="Primary" className="ml-auto hidden items-center gap-7 lg:flex xl:gap-9">
             {siteConfig.navLinks.map((item) => {
               const active = isActivePath(pathname, item.href);
-              const showMusicDropdown = item.href === "/film-music" && musicSectionLinks.length > 0;
-
-              if (showMusicDropdown) {
-                return (
-                  <div key={item.href} className="group relative">
-                    <Link
-                      href={item.href}
-                      aria-current={active ? "page" : undefined}
-                      aria-haspopup="menu"
-                      className={`relative inline-flex items-center font-heading text-[0.98rem] uppercase tracking-[0.2em] transition ${
-                        active ? "text-accent" : linkClassName
-                      } after:absolute after:-bottom-2 after:left-0 after:h-px after:transition-all ${
-                        active ? "after:w-full after:bg-accent" : "after:w-0 hover:after:w-full hover:after:bg-current"
-                      }`}
-                    >
-                      {item.label}
-                    </Link>
-
-                    <div className="pointer-events-none absolute left-0 top-full z-20 w-[15.5rem] pt-3 opacity-0 transition duration-200 group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:opacity-100">
-                      <div className={`overflow-hidden border ${desktopDropdownShellClassName}`}>
-                        {musicSectionLinks.map((sectionLink) => (
-                          <Link
-                            key={sectionLink.href}
-                            href={sectionLink.href}
-                            className={`block px-4 py-3 font-heading text-[0.96rem] uppercase tracking-[0.16em] transition ${desktopDropdownLinkClassName}`}
-                          >
-                            {sectionLink.label}
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                );
-              }
 
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  aria-current={active ? "page" : undefined}
+                  aria-current={active ? (pathname === item.href ? "page" : "location") : undefined}
                   className={`relative font-heading text-[0.98rem] uppercase tracking-[0.2em] transition ${
-                    active ? "text-accent" : linkClassName
+                    active ? activeLinkClassName : linkClassName
                   } after:absolute after:-bottom-2 after:left-0 after:h-px after:transition-all ${
                     active ? "after:w-full after:bg-accent" : "after:w-0 hover:after:w-full hover:after:bg-current"
                   }`}
@@ -225,49 +189,19 @@ export function Header() {
       {mobileMenuOpen ? (
         <div className="border-t border-black/[0.10] bg-paper text-ink shadow-[0_22px_40px_rgba(23,18,16,0.08)] lg:hidden">
           <Container className="max-w-none px-4 sm:px-5">
-            <div className="flex min-h-[calc(100svh-76px)] flex-col justify-between py-6">
+            <div className="flex h-[calc(100svh-76px)] flex-col justify-between gap-6 overflow-y-auto py-6 md:h-[calc(100svh-92px)]">
               <nav aria-label="Mobile primary" className="flex flex-col border-t border-black/[0.10]">
                 {siteConfig.navLinks.map((item) => {
                   const active = isActivePath(pathname, item.href);
-                  const showMusicDropdown = item.href === "/film-music" && musicSectionLinks.length > 0;
-
-                  if (showMusicDropdown) {
-                    return (
-                      <div key={item.href} className="border-b border-black/[0.10] py-5">
-                        <Link
-                          href={item.href}
-                          onClick={(event) => handleMobileNavClick(event, item.href)}
-                          aria-current={active ? "page" : undefined}
-                          className={`block font-heading text-[1.14rem] uppercase tracking-[0.18em] transition ${
-                            active ? "text-accent" : "text-ink/[0.82]"
-                          }`}
-                        >
-                          {item.label}
-                        </Link>
-                        <div className="mt-4 flex flex-col gap-3 pl-4">
-                          {musicSectionLinks.map((sectionLink) => (
-                            <Link
-                              key={sectionLink.href}
-                              href={sectionLink.href}
-                              onClick={() => setMobileMenuOpen(false)}
-                              className="font-heading text-[0.98rem] uppercase tracking-[0.16em] text-ink/[0.66] transition hover:text-accent"
-                            >
-                              {sectionLink.label}
-                            </Link>
-                          ))}
-                        </div>
-                      </div>
-                    );
-                  }
 
                   return (
                     <Link
                       key={item.href}
                       href={item.href}
                       onClick={(event) => handleMobileNavClick(event, item.href)}
-                      aria-current={active ? "page" : undefined}
+                      aria-current={active ? (pathname === item.href ? "page" : "location") : undefined}
                       className={`border-b border-black/[0.10] py-5 font-heading text-[1.14rem] uppercase tracking-[0.18em] transition ${
-                        active ? "text-accent" : "text-ink/[0.82]"
+                        active ? "text-ink underline decoration-accent underline-offset-4" : "text-ink/[0.82]"
                       }`}
                     >
                       {item.label}

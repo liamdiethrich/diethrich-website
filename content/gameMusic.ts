@@ -64,7 +64,7 @@ export const layeredIntensityDemoTrack: LayeredTrack = {
 
 export const smokeBreakMenuTrack: NormalTrack = {
   type: "normal",
-  title: "Smoke Break Menu Music",
+  title: "Smoke Break! Menu Music",
   mood: "Menu Music",
   audioUrl: "/audio/game-music/smoke-break-menu-music.m4a",
   image: "/images/game-music/smoke-break-menu-music.jpg"

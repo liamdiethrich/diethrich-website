@@ -7,7 +7,6 @@ import { FilmMusicAudioTrack } from "@/content/filmMusic";
 
 type AudioTrackCardProps = {
   track: FilmMusicAudioTrack;
-  index?: number;
 };
 
 function formatClockTime(seconds: number) {
@@ -21,12 +20,11 @@ function formatClockTime(seconds: number) {
   return `${minutes}:${remainingSeconds.toString().padStart(2, "0")}`;
 }
 
-export function AudioTrackCard({ track, index }: AudioTrackCardProps) {
+export function AudioTrackCard({ track }: AudioTrackCardProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
-  const trackNumber = typeof index === "number" ? String(index + 1).padStart(2, "0") : null;
   const progressPercent = duration > 0 ? Math.min(100, Math.max(0, (currentTime / duration) * 100)) : 0;
 
   useEffect(() => {
@@ -70,37 +68,31 @@ export function AudioTrackCard({ track, index }: AudioTrackCardProps) {
 
   return (
     <article className="group w-full overflow-hidden border border-black/[0.10] bg-[#181413] text-ivory shadow-[0_20px_42px_rgba(23,18,16,0.12)]">
-      <div className="grid sm:grid-cols-[140px_minmax(0,1fr)]">
-        <div className="relative aspect-[5/4] overflow-hidden bg-[#111010] sm:aspect-auto sm:min-h-[152px]">
+      <div className="grid grid-cols-[3.75rem_minmax(0,1fr)] sm:grid-cols-[6.25rem_minmax(0,1fr)]">
+        <div className="relative overflow-hidden bg-[#111010]">
           {track.imageUrl ? (
             <Image
               src={track.imageUrl}
-              alt={`${track.title} title card`}
+              alt=""
               fill
-              sizes="(max-width: 640px) 100vw, 140px"
+              sizes="(max-width: 639px) 60px, 100px"
               className="object-cover transition duration-500 group-hover:scale-[1.01]"
             />
-          ) : (
-            <div className="flex h-full w-full items-center justify-center bg-[radial-gradient(circle_at_top,#3a3a40_0%,#1a1b1f_48%,#101114_100%)] px-6 text-center">
-              <p className="font-heading text-[1.08rem] uppercase tracking-[0.14em] text-neutral-200 md:text-[1.14rem]">
-                {track.title}
-              </p>
-            </div>
-          )}
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,10,12,0.04)_0%,rgba(10,10,12,0.42)_100%)]" />
-          {trackNumber ? (
-            <span className="absolute left-3 top-3 border border-white/[0.10] bg-black/[0.48] px-2.5 py-1 font-heading text-[0.94rem] uppercase tracking-[0.16em] text-ivory/[0.78] backdrop-blur-sm">
-              {trackNumber}
-            </span>
           ) : null}
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,10,12,0.04)_0%,rgba(10,10,12,0.42)_100%)]" />
         </div>
 
-        <div className="min-w-0 p-4 md:p-5">
+        <div className="min-w-0 p-3 md:p-4">
           <div className="flex items-start justify-between gap-4">
             <div className="min-w-0 space-y-1.5">
               <h3 className="font-display text-[1.62rem] leading-[0.96] text-ivory md:text-[1.98rem]">
                 {track.title}
               </h3>
+              {track.musical ? (
+                <p className="text-[0.98rem] leading-snug text-ivory/[0.78]">
+                  Song from <em>{track.musical}</em>, a musical in development
+                </p>
+              ) : null}
             </div>
             <button
               type="button"
@@ -120,14 +112,14 @@ export function AudioTrackCard({ track, index }: AudioTrackCardProps) {
             </button>
           </div>
 
-          <div className="mt-5 border-t border-white/[0.08] pt-3.5">
-            <div className="mb-2 flex items-center justify-between gap-3 text-[0.92rem] uppercase tracking-[0.12em] text-ivory/[0.42]">
-              <div className="font-heading">{trackNumber ? `${trackNumber} / Listen` : "Listen"}</div>
+          <div className="mt-2 border-t border-white/[0.10] pt-2">
+            <div className="flex items-center justify-between gap-3 text-[0.92rem] uppercase tracking-[0.10em] text-ivory/[0.65]">
+              <div className="font-heading">{isPlaying ? "Playing" : "Ready"}</div>
               <div>
                 {formatClockTime(currentTime)} / {formatClockTime(duration)}
               </div>
             </div>
-            <div className="-mx-1 px-1 py-2">
+            <div className="-mx-1 px-1 pb-1">
               <input
                 type="range"
                 min={0}
@@ -140,10 +132,6 @@ export function AudioTrackCard({ track, index }: AudioTrackCardProps) {
                 className="music-range-dark music-range-progress w-full cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
                 style={{ "--range-progress": `${progressPercent}%` } as CSSProperties}
               />
-            </div>
-            <div className="mt-2 flex items-center justify-between gap-3 text-[0.92rem] uppercase tracking-[0.12em] text-ivory/[0.40]">
-              <div className="font-heading text-accent/[0.90]">{isPlaying ? "Playing" : "Ready"}</div>
-              <div className="h-px flex-1 bg-white/[0.08]" />
             </div>
           </div>
         </div>

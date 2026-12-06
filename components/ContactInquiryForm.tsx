@@ -19,8 +19,6 @@ type ValidatedFieldName = "name" | "email" | "message";
 
 type FormErrors = Partial<Record<ValidatedFieldName, string>>;
 
-const projectTypeOptions = ["Film Music", "Game Music", "Concert Commission", "Creative Collaboration", "Other"] as const;
-
 const initialValues: FormValues = {
   name: "",
   email: "",
@@ -74,7 +72,7 @@ function buildMailtoHref(emailAddress: string, values: FormValues) {
   const timeline = values.timeline.trim();
   const message = values.message.trim();
 
-  const subject = ["Project Inquiry", projectType, name].filter(Boolean).join(" | ");
+  const subject = ["Composition inquiry", projectType, name].filter(Boolean).join(" | ");
 
   const detailLines = [
     `Name: ${name}`,
@@ -105,7 +103,7 @@ export function ContactInquiryForm({ emailAddress }: ContactInquiryFormProps) {
     }));
   };
 
-  const handleChange = (event: ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
+  const handleChange = (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = event.currentTarget;
 
     updateField(name as keyof FormValues, value);
@@ -205,24 +203,16 @@ export function ContactInquiryForm({ emailAddress }: ContactInquiryFormProps) {
       <div className="grid gap-5 md:grid-cols-2">
         <div className="space-y-2.5">
           <label htmlFor="projectType" className={labelClassName}>
-            Project Type
+            Project type (optional)
           </label>
-          <select
+          <input
             id="projectType"
             name="projectType"
+            type="text"
             value={values.projectType}
             onChange={handleChange}
             className={inputClassName}
-          >
-            <option value="">
-              Select project type
-            </option>
-            {projectTypeOptions.map((option) => (
-              <option key={option} value={option}>
-                {option}
-              </option>
-            ))}
-          </select>
+          />
         </div>
 
         <div className="space-y-2.5">
@@ -282,8 +272,7 @@ export function ContactInquiryForm({ emailAddress }: ContactInquiryFormProps) {
                 aria-live="polite"
                 className="max-w-[28rem] text-[0.98rem] leading-relaxed text-ink/[0.62] md:text-[1.02rem]"
               >
-                Your draft should open in your email app. If it doesn’t, please make sure a default email app is
-                enabled and try again.
+                Your draft is ready to open in your email app.
               </p>
             ) : null}
           </div>

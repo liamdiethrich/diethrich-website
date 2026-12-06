@@ -82,12 +82,18 @@ body {
   border-radius: 999px;
 }
 
-.music-range::-webkit-slider-runnable-track,
+.music-range::-webkit-slider-runnable-track {
+  background: rgba(23, 18, 16, 0.2);
+}
+
 .music-range::-moz-range-track {
   background: rgba(23, 18, 16, 0.2);
 }
 
-.music-range-dark::-webkit-slider-runnable-track,
+.music-range-dark::-webkit-slider-runnable-track {
+  background: rgba(246, 240, 231, 0.18);
+}
+
 .music-range-dark::-moz-range-track {
   background: rgba(246, 240, 231, 0.18);
 }

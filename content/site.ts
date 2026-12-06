@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+
 export type NavItem = {
   label: string;
   href: string;
@@ -19,13 +21,8 @@ export const siteConfig = {
   logoText: "LIAM DIETHRICH",
   navLinks: [
     { label: "Home", href: "/" },
-    { label: "Music", href: "/film-music" },
+    { label: "Work", href: "/work" },
     { label: "About", href: "/about" }
-  ] satisfies NavItem[],
-  musicSectionLinks: [
-    { label: "Film Music", href: "/film-music#film-work" },
-    { label: "Game Music", href: "/film-music#game-music" },
-    { label: "Additional Music", href: "/film-music#audio-tracks" }
   ] satisfies NavItem[],
   socialLinks: [
     {
@@ -47,5 +44,20 @@ export const siteConfig = {
     }
   } satisfies Record<"email" | "instagram", ContactMethod>,
   resumeUrl: "/documents/liam-diethrich-resume.pdf",
-  ctaUrl: "/film-music"
+  workUrl: "/work"
 };
+
+export function pageMetadata(title: string, description: string, path: string): Metadata {
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      title: `${title} | Liam Diethrich`,
+      description,
+      url: path,
+      siteName: "Liam Diethrich",
+      type: "website"
+    }
+  };
+}

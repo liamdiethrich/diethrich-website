@@ -642,6 +642,9 @@ export function LayeredIntensityPlayer({ track }: LayeredIntensityPlayerProps) {
             <div className="min-w-0 space-y-2.5">
               <p className="font-heading text-[0.96rem] uppercase tracking-[0.18em] text-accent">{track.mood}</p>
               <h3 className="font-display text-[2.15rem] leading-[0.96] text-ivory md:text-[2.8rem]">{track.title}</h3>
+              <p id={`${sliderId}-hint`} className="max-w-[31rem] text-[1.04rem] leading-snug text-ivory/[0.76]">
+                Press Play, then drag the intensity slider to crossfade between three synchronized layers.
+              </p>
             </div>
 
             <div className="self-start md:self-end">
@@ -770,15 +773,17 @@ export function LayeredIntensityPlayer({ track }: LayeredIntensityPlayerProps) {
               <input
                 id={sliderId}
                 aria-label="Intensity slider"
+                aria-describedby={`${sliderId}-hint`}
+                aria-valuetext={`${intensityLabel} (${sliderValue.toFixed(2)} of 2)`}
                 type="range"
                 min={0}
                 max={2}
                 step={0.01}
                 value={sliderValue}
                 onChange={onSliderChange}
-                className="music-range-dark w-full"
+                className="music-range-dark w-full touch-pan-y focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               />
-              <div className="grid grid-cols-3 gap-2 font-heading text-[0.92rem] uppercase tracking-[0.14em] text-ivory/[0.46]">
+              <div className="grid grid-cols-3 gap-2 font-heading text-[0.92rem] uppercase tracking-[0.14em] text-ivory/[0.70]">
                 <span>Very Intense</span>
                 <span className="text-center">Intense</span>
                 <span className="text-right">Ambient</span>

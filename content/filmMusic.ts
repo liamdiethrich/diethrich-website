@@ -6,7 +6,7 @@ export type FilmMusicItem = {
   embedUrl?: string;
   posterImage?: string;
   description: string;
-  homeCaption?: string;
+  credit?: string;
 };
 
 export type FilmMusicAudioTrack = {
@@ -14,17 +14,28 @@ export type FilmMusicAudioTrack = {
   title: string;
   audioUrl: string;
   imageUrl?: string;
+  musical?: string;
 };
 
+export const dataMosh = {
+  slug: "datamosh",
+  title: "DataMosh",
+  videoUrl: "/video/film-music/datamosh.mp4",
+  posterImage: "/images/film-music/datamosh-poster-widescreen.jpg",
+  description: "An original audiovisual collaboration.",
+  credit: "Music recorded by Ex Ibex."
+} satisfies FilmMusicItem;
+
 export const filmMusicItems: FilmMusicItem[] = [
+  dataMosh,
   {
     slug: "in-another-life-rescore",
     sourceTitle: "Everything Everywhere All at Once",
     title: "In Another Life (Rescore)",
     videoUrl: "/video/featured/in-another-life-rescore.mp4",
     posterImage: "/images/featured/in-another-life-poster-widescreen.jpg",
-    description: "A lyrical orchestral rescore built around memory, restraint, and the scene’s emotional turn.",
-    homeCaption: "Recorded with the RTVE Symphony Orchestra at Teatro Verdi."
+    description: "A lyrical orchestral rescore for a scene about memory.",
+    credit: "Recorded with the RTVE Symphony Orchestra at Teatro Verdi."
   },
   {
     slug: "the-sunken-place-rescore",
@@ -33,15 +44,7 @@ export const filmMusicItems: FilmMusicItem[] = [
     videoUrl: "/video/film-music/the-sunken-place-rescore.mp4",
     posterImage: "/images/film-music/the-sunken-place-poster-widescreen.jpg",
     description: "A psychological-horror rescore shaped around tension, disorientation, and controlled escalation.",
-    homeCaption: "A new score for a scene from Jordan Peele’s Get Out."
-  },
-  {
-    slug: "datamosh",
-    title: "DataMosh",
-    videoUrl: "/video/film-music/datamosh.mp4",
-    posterImage: "/images/film-music/datamosh-poster-widescreen.jpg",
-    description: "An original screen-music collaboration presented with its complete visual sequence.",
-    homeCaption: "Music recorded by Ex Ibex."
+    credit: "A new score for a scene from Jordan Peele’s Get Out."
   },
   {
     slug: "life-is-beautiful",
@@ -50,7 +53,7 @@ export const filmMusicItems: FilmMusicItem[] = [
     videoUrl: "/video/featured/life-is-beautiful-scene-final.mp4",
     posterImage: "/images/featured/life-is-beautiful-poster-widescreen.jpg",
     description: "An orchestral rescore that follows the scene from tenderness into urgency without losing its human scale.",
-    homeCaption: "Recorded with a 52-piece orchestra at the Eastwood Scoring Stage at Warner Bros. Studios."
+    credit: "Recorded with a 52-piece orchestra at the Eastwood Scoring Stage at Warner Bros. Studios."
   }
 ];
 
@@ -58,6 +61,7 @@ export const filmMusicAudioTracks: FilmMusicAudioTrack[] = [
   {
     slug: "finally-free",
     title: "Finally Free",
+    musical: "Paganini",
     audioUrl: "/audio/film-music/finally-free.wav",
     imageUrl: "/images/film-music/audio-tracks/finally-free.png"
   },

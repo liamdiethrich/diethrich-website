@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Container } from "@/components/Container";
 import { PosterVideoCard } from "@/components/PosterVideoCard";
 import { filmMusicItems } from "@/content/filmMusic";
+import { pageMetadata, siteConfig } from "@/content/site";
 
 type FilmDetailPageProps = {
   params: Promise<{ slug: string }>;
@@ -21,10 +22,7 @@ export async function generateMetadata({ params }: FilmDetailPageProps): Promise
     return {};
   }
 
-  return {
-    title: item.title,
-    description: item.description
-  };
+  return pageMetadata(item.title, item.description, `/film-music/${item.slug}`);
 }
 
 export default async function FilmDetailPage({ params }: FilmDetailPageProps) {
@@ -44,10 +42,10 @@ export default async function FilmDetailPage({ params }: FilmDetailPageProps) {
       <section className="border-b border-black/[0.08] bg-[linear-gradient(135deg,#f0e8dc_0%,#e3d9cc_100%)] py-10 md:py-12 lg:py-14">
         <Container className="max-w-none px-4 sm:px-5 md:px-[44px] xl:px-[60px]">
           <Link
-            href="/film-music#film-work"
+            href={`${siteConfig.workUrl}#film-work`}
             className="inline-flex items-center gap-2 font-heading text-[0.92rem] uppercase tracking-[0.18em] text-ink/[0.52] transition hover:text-accent"
           >
-            <span aria-hidden="true">←</span> All film music
+            <span aria-hidden="true">←</span> Back to Screen
           </Link>
           <div className="mt-6 grid gap-6 border-t border-black/[0.10] pt-6 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,31rem)] lg:items-end lg:gap-x-16">
             <div className="space-y-3">
@@ -94,13 +92,13 @@ export default async function FilmDetailPage({ params }: FilmDetailPageProps) {
         <Container className="max-w-none px-4 sm:px-5 md:px-[44px] xl:px-[60px]">
           <div className="grid gap-10 border-t border-black/[0.10] pt-6 md:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] md:gap-x-16 md:pt-7 xl:gap-x-24">
             <div>
-              <p className="font-heading text-[0.94rem] uppercase tracking-[0.2em] text-accent">Production note</p>
+              <p className="font-heading text-[0.94rem] uppercase tracking-[0.2em] text-accent">Project credit</p>
               <p className="mt-4 max-w-[28rem] font-display text-[1.8rem] leading-[1.12] text-ink md:text-[2.2rem]">
-                {item.homeCaption}
+                {item.credit}
               </p>
             </div>
             <div>
-              <p className="font-heading text-[0.94rem] uppercase tracking-[0.2em] text-ink/[0.44]">Continue listening</p>
+              <p className="font-heading text-[0.94rem] uppercase tracking-[0.2em] text-ink/[0.44]">Related screen work</p>
               <div className="mt-4 grid gap-3 sm:grid-cols-2">
                 {[{ label: "Previous", work: previousItem }, { label: "Next", work: nextItem }].map(({ label, work }) => (
                   <Link

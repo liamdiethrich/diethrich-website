@@ -22,13 +22,15 @@ const cormorantGaramond = Cormorant_Garamond({
   weight: ["400", "500", "600", "700"]
 });
 
+const siteDescription = "Music for live performance, installations, and moving image by composer and violinist Liam Diethrich.";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://liamdiethrich.com"),
+  metadataBase: new URL("https://www.liamdiethrich.com"),
   title: {
     default: "Liam Diethrich | Composer & Violinist",
     template: "%s | Liam Diethrich"
   },
-  description: "Award-winning music for film, games, and the concert stage by composer and violinist Liam Diethrich.",
+  description: siteDescription,
   icons: {
     icon: "/icon.png"
   },
@@ -37,8 +39,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Liam Diethrich | Composer & Violinist",
-    description: "Award-winning music for film, games, and the concert stage.",
-    url: "https://liamdiethrich.com",
+    description: siteDescription,
+    url: "/",
     siteName: "Liam Diethrich",
     type: "website"
   }
