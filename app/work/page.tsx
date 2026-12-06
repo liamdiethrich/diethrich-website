@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Container } from "@/components/Container";
 import { FilmGridItem } from "@/components/FilmGridItem";
 import { AudioTrackCard } from "@/components/AudioTrackCard";
@@ -30,14 +29,14 @@ export default function WorkPage() {
         aside={
           <nav aria-label="Work sections" className="flex flex-wrap gap-x-5 gap-y-1">
             {workSections.map(({ label, id }) => (
-              <Link
+              <a
                 key={id}
                 href={`#${id}`}
                 className="inline-flex min-h-10 items-center gap-2 font-heading text-[1rem] uppercase tracking-[0.13em] text-ink/[0.82] underline decoration-ink/[0.25] underline-offset-4 transition hover:decoration-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
               >
                 {label}
                 <span aria-hidden="true">↘</span>
-              </Link>
+              </a>
             ))}
           </nav>
         }

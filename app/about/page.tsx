@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Container } from "@/components/Container";
 import { SecondaryPageMasthead } from "@/components/SecondaryPageMasthead";
 import { pageMetadata, siteConfig } from "@/content/site";
@@ -37,9 +36,9 @@ export default function AboutPage() {
                   School and an M.M. in Screen Scoring from the University of Southern California.
                 </p>
                 <p>
-                  The Juilliard Orchestra premiered <Link href={`${siteConfig.workUrl}#${fractured.id}`} className="italic underline underline-offset-4">Fractured</Link>,
+                  The Juilliard Orchestra premiered <a href={`${siteConfig.workUrl}#${fractured.id}`} className="italic underline underline-offset-4">Fractured</a>,
                   and Amani Winds has performed his music. His composition{" "}
-                  <Link href={`${siteConfig.workUrl}#${emergingFromTheCave.id}`} className="italic underline underline-offset-4">Emerging From the Cave</Link>{" "}
+                  <a href={`${siteConfig.workUrl}#${emergingFromTheCave.id}`} className="italic underline underline-offset-4">Emerging From the Cave</a>{" "}
                   was presented in 360-degree ambisonic sound at Juilliard.
                 </p>
               </div>
@@ -59,14 +58,14 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              <Link
+              <a
                 href={siteConfig.resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-12 items-center justify-center rounded-full border border-ink/[0.25] bg-white/[0.45] px-6 font-heading text-[0.98rem] uppercase tracking-[0.18em] transition hover:border-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
               >
                 View résumé
-              </Link>
+              </a>
             </div>
           </div>
         </Container>

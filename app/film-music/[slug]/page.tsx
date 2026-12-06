@@ -41,12 +41,12 @@ export default async function FilmDetailPage({ params }: FilmDetailPageProps) {
     <div className="bg-paper text-ink">
       <section className="border-b border-black/[0.08] bg-[linear-gradient(135deg,#f0e8dc_0%,#e3d9cc_100%)] py-10 md:py-12 lg:py-14">
         <Container className="max-w-none px-4 sm:px-5 md:px-[44px] xl:px-[60px]">
-          <Link
+          <a
             href={`${siteConfig.workUrl}#film-work`}
             className="inline-flex items-center gap-2 font-heading text-[0.92rem] uppercase tracking-[0.18em] text-ink/[0.52] transition hover:text-accent"
           >
             <span aria-hidden="true">←</span> Back to Screen
-          </Link>
+          </a>
           <div className="mt-6 grid gap-6 border-t border-black/[0.10] pt-6 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,31rem)] lg:items-end lg:gap-x-16">
             <div className="space-y-3">
               <p className="font-heading text-[0.94rem] uppercase tracking-[0.2em] text-accent md:text-[0.98rem]">

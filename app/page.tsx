@@ -88,7 +88,7 @@ export default function HomePage() {
           <div className="grid gap-3 sm:grid-cols-2 md:gap-4">
             {selectedWorks.map((item) => (
               <article key={item.href}>
-                <Link
+                <a
                   href={item.href}
                   className="group flex h-full min-h-[6rem] overflow-hidden border border-black/[0.13] bg-white/[0.30] transition hover:border-ink/[0.38] hover:bg-white/[0.53] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
                 >
@@ -110,7 +110,7 @@ export default function HomePage() {
                     </div>
                     <p className="mt-2 text-[1.03rem] leading-snug text-ink/[0.76]">{item.credit}</p>
                   </div>
-                </Link>
+                </a>
               </article>
             ))}
           </div>
