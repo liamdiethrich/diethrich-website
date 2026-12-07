@@ -4,7 +4,7 @@ import { Container } from "@/components/Container";
 import { dataMosh } from "@/content/filmMusic";
 import { layeredIntensityDemoTrack } from "@/content/gameMusic";
 import { siteConfig } from "@/content/site";
-import { fractured, tranquility } from "@/content/work";
+import { fractured, serenity } from "@/content/work";
 
 type SelectedWork = {
   title: string;
@@ -20,9 +20,9 @@ const selectedWorks: SelectedWork[] = [
     href: `${siteConfig.workUrl}#${fractured.id}`
   },
   {
-    title: tranquility.title,
-    credit: tranquility.credit,
-    href: `${siteConfig.workUrl}#${tranquility.id}`
+    title: serenity.title,
+    credit: serenity.credit,
+    href: `${siteConfig.workUrl}#${serenity.id}`
   },
   {
     title: "Scored to Picture",

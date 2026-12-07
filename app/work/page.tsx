@@ -8,7 +8,7 @@ import { PosterAudioCard } from "@/components/PosterAudioCard";
 import { filmMusicAudioTracks, filmMusicItems } from "@/content/filmMusic";
 import { layeredIntensityDemoTrack, smokeBreakMenuTrack } from "@/content/gameMusic";
 import { pageMetadata, siteConfig } from "@/content/site";
-import { fractured, tranquility, workSections } from "@/content/work";
+import { fractured, serenity, workSections } from "@/content/work";
 
 export const metadata = pageMetadata(
   "Work",
@@ -46,12 +46,15 @@ export default function WorkPage() {
       <Container className={`${pageGutters} grid gap-x-8 gap-y-8 py-8 md:grid-cols-2 md:py-12`}>
         {[
           { label: "Concert", id: "concert", project: fractured },
-          { label: "Installations", id: "installations", project: tranquility }
+          { label: "Installations", id: "installations", project: serenity }
         ].map(({ label, id, project }) => (
           <section key={id} id={id} aria-labelledby={`${id}-heading`} className={`${anchorOffset} flex flex-col`}>
             <h2 id={`${id}-heading`} className={sectionHeading}>{label}</h2>
             <article id={project.id} className={`${anchorOffset} mt-4 flex flex-1 flex-col border border-black/[0.13] bg-white/[0.32] p-4 md:p-6`}>
-              <h3 id={project.legacyId} className={`${anchorOffset} font-display text-[1.9rem] leading-none md:text-[2.4rem]`}>
+              {project.legacyIds?.map((id) => (
+                <span key={id} id={id} className={`block ${anchorOffset}`} aria-hidden="true" />
+              ))}
+              <h3 className="font-display text-[1.9rem] leading-none md:text-[2.4rem]">
                 {project.title}
               </h3>
               <p className="mt-2 text-[1.12rem] leading-snug text-ink/[0.76]">{project.credit}</p>

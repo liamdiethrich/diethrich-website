@@ -13,7 +13,7 @@ type AudioWork = {
   audioUrl?: string;
   audioLabel?: string;
   programUrl?: string;
-  legacyId?: string;
+  legacyIds?: string[];
 };
 
 export const fractured: AudioWork = {
@@ -25,11 +25,11 @@ export const fractured: AudioWork = {
   programUrl: "https://www.juilliard.edu/sites/default/files/12.10_composers_concert_accessible.pdf"
 };
 
-export const tranquility: AudioWork = {
-  id: "tranquility",
-  legacyId: "emerging-from-the-cave",
-  title: "Tranquility",
+export const serenity: AudioWork = {
+  id: "serenity",
+  legacyIds: ["emerging-from-the-cave", "tranquility"],
+  title: "Serenity",
   credit: "A cue in development for an art exhibition.",
-  audioUrl: "/audio/installations/tranquility.flac",
+  audioUrl: "/audio/installations/serenity.flac",
   audioLabel: "Full mix"
 };
