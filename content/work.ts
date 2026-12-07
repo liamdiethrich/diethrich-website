@@ -29,5 +29,7 @@ export const tranquility: AudioWork = {
   id: "tranquility",
   legacyId: "emerging-from-the-cave",
   title: "Tranquility",
-  credit: "A cue in development for an art exhibition."
+  credit: "A cue in development for an art exhibition.",
+  audioUrl: "/audio/installations/tranquility.flac",
+  audioLabel: "Full mix"
 };
